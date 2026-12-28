@@ -4,9 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#0071E3">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230071E3'/%3E%3Ctext x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-size='34' font-family='SF Pro Display,-apple-system,sans-serif' font-weight='800' fill='white'%3EB%3C/text%3E%3C/svg%3E">
-<title>The Daily Bugle — Gothenburg Edition · December 27, 2026</title>
+<title>The Daily Bugle — Gothenburg Edition · December 28, 2026</title>
 <style>
   :root {
     --bg-base: #EAF0F8;
@@ -365,21 +363,15 @@
     display: block;
     background: #111827;
   }
-  .media-cover-box {
-    width: 106px;
-    height: 106px;
-    border-radius: 14px;
-    background: linear-gradient(145deg, #4c1d95, #1e1b4b);
-    color: #fff;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    text-align: center;
-    padding: 8px;
+  .media-album {
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 12px;
     flex-shrink: 0;
     border: 1px solid var(--glass-border);
-    text-decoration: none;
+    display: block;
+    background: #1e1b4b;
   }
 
   @media (max-width: 1024px) {
@@ -401,14 +393,13 @@
   <!-- 1. MASTHEAD -->
   <div style="display:flex;justify-content:space-between;align-items:center;padding:4px 4px 18px;flex-wrap:wrap;gap:12px;">
     <div>
-      <div style="font-size:11.5px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);">Gothenburg Edition · Final Full Build</div>
+      <div style="font-size:11.5px;font-weight:800;letter-spacing:0.14em;text-transform:uppercase;color:var(--accent);">Gothenburg Edition · Daily Full Build</div>
       <h1 style="font-size:36px;font-weight:800;letter-spacing:-0.03em;margin:2px 0 0;line-height:1.05;">The Daily Bugle</h1>
     </div>
     <div style="display:flex;align-items:center;gap:14px;">
       <div style="text-align:right;font-size:12px;color:var(--muted);font-weight:600;">
-        Sunday, Dec 27, 2026<br>11:08 CET · Complete Edition
+        Monday, Dec 28, 2026<br>09:00 CET · Complete Edition
       </div>
-      <a class="nav-pill" href="https://chuyespinosa92-lang.github.io/fleet-digest/" target="_blank" rel="noopener" style="font-size:12px;padding:7px 14px;">⇄ Fleet Digest</a>
       <a class="nav-pill" href="#brief" style="font-size:12px;padding:7px 14px;">↓ Index</a>
       <button id="themeToggle" class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Toggle light and dark mode">
         <span id="themeIcon">🌓</span><span id="themeLabel">Theme</span>
@@ -418,29 +409,29 @@
 
   <!-- 2. HERO HEADLINE CAROUSEL -->
   <div class="hero-carousel" aria-label="Top international headlines carousel">
-    <a class="hero-slide" href="https://www.ecb.europa.eu/press/pr/date/html/index.en.html" target="_blank" rel="noopener">
-      <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1000&h=640&fit=crop" alt="European financial district">
-      <div class="hero-scrim"><span class="hero-tag">World · Economy</span><h2 class="hero-title">European Central Bank Sets Tone for 2027 Eurozone Policy Path</h2><p class="hero-sub">Governing Council signals data-dependent easing pace as core inflation stabilizes near target.</p></div>
+    <a class="hero-slide" href="https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-27-2026/" target="_blank" rel="noopener">
+      <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1000&h=640&fit=crop" alt="Geopolitical briefing">
+      <div class="hero-scrim"><span class="hero-tag">World · Defense</span><h2 class="hero-title">Ukraine Strikes Bryansk Missile Component Plant With Domestic Missiles</h2><p class="story-sub" style="color:rgba(255,255,255,0.88);margin:0;">ISW assesses the first all-domestic strike package targeting Iskander and aerospace connector production.</p></div>
     </a>
-    <a class="hero-slide" href="https://www.iea.org/topics/energy-storage" target="_blank" rel="noopener">
-      <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?w=1000&h=640&fit=crop" alt="Utility-scale solar array">
-      <div class="hero-scrim"><span class="hero-tag">Energy · Climate</span><h2 class="hero-title">Grid-Scale Battery Storage Hits Record Global Additions in 2026</h2><p class="hero-sub">Rapid deployments smooth evening demand peaks across solar-heavy power grids worldwide.</p></div>
+    <a class="hero-slide" href="https://www.ksat.com/news/world/2026/12/28/bangladeshs-ousted-prime-minister-sheikh-hasina-vows-return-despite-death-sentence/" target="_blank" rel="noopener">
+      <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=1000&h=640&fit=crop" alt="South Asia news">
+      <div class="hero-scrim"><span class="hero-tag">South Asia · Politics</span><h2 class="hero-title">Bangladesh’s Ousted PM Sheikh Hasina Vows Return Despite Sentence</h2><p class="hero-sub">Border tensions rise near Petrapole-Benapole as Dhaka presses New Delhi on extradition requests.</p></div>
     </a>
-    <a class="hero-slide" href="https://www.esa.int/Science_Exploration/Space_Science" target="_blank" rel="noopener">
-      <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=1000&h=640&fit=crop" alt="Earth from orbit">
-      <div class="hero-scrim"><span class="hero-tag">Space · Science</span><h2 class="hero-title">ESA Deep-Space Missions Prepare 2027 Exoplanet Campaigns</h2><p class="hero-sub">Next-generation spectroscopy instruments target atmospheric signatures of temperate worlds.</p></div>
+    <a class="hero-slide" href="https://www.pulse.ng/story/michael-olise-victor-wembanyama-nba-christmas-viral-2026122614372664423" target="_blank" rel="noopener">
+      <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=1000&h=640&fit=crop" alt="Basketball game">
+      <div class="hero-scrim"><span class="hero-tag">Sports · NBA &amp; Football</span><h2 class="hero-title">Wembanyama Drops 41 &amp; 13 as Bayern’s Michael Olise Watches Courtside</h2><p class="hero-sub">Spurs improve to an NBA-best 27–6 after a clutch Christmas rematch victory over New York.</p></div>
     </a>
-    <a class="hero-slide" href="https://www.who.int/news" target="_blank" rel="noopener">
-      <img src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?w=1000&h=640&fit=crop" alt="Vaccine lab">
-      <div class="hero-scrim"><span class="hero-tag">Global Health</span><h2 class="hero-title">WHO Year-End Briefing Details Regional Vaccine Hubs</h2><p class="hero-sub">Localized manufacturing partnerships aim to shorten future outbreak response timelines.</p></div>
+    <a class="hero-slide" href="https://www.spaceweather.gov/products/3-day-forecast" target="_blank" rel="noopener">
+      <img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=1000&h=640&fit=crop" alt="Night sky space weather">
+      <div class="hero-scrim"><span class="hero-tag">Space · Forecast</span><h2 class="hero-title">NOAA Issues Quiet-to-Unsettled Geomagnetic Outlook (Max KP 3.67)</h2><p class="hero-sub">Minor-to-moderate R1–R2 radio blackout probability holds at 10% through December 28.</p></div>
     </a>
-    <a class="hero-slide" href="https://news.ycombinator.com/front?day=2026-12-24" target="_blank" rel="noopener">
-      <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=1000&h=640&fit=crop" alt="AI microchip">
-      <div class="hero-scrim"><span class="hero-tag">AI · Policy</span><h2 class="hero-title">Open-Source AI Backers Organize for Washington Policy Debate</h2><p class="hero-sub">Developers push back against restrictive compute licensing rules (1,984 HN pts).</p></div>
+    <a class="hero-slide" href="https://www.vasttrafik.se/en/about-vasttrafik/blog/thanks-zone-b/" target="_blank" rel="noopener">
+      <img src="https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=1000&h=640&fit=crop" alt="Swedish nature">
+      <div class="hero-scrim"><span class="hero-tag">Sweden · Travel</span><h2 class="hero-title">Winter Day Trips Beyond Gothenburg: Exploring Västtrafik Zone B</h2><p class="hero-sub">Alingsås cafes, Nolhaga Castle Park, and Risveden’s 613-hectare forest reserve under 30 minutes away.</p></div>
     </a>
-    <a class="hero-slide" href="https://www.bundesliga.com/en/bundesliga/news" target="_blank" rel="noopener">
-      <img src="https://images.unsplash.com/photo-1431324155629-1a6deb1dec8d?w=1000&h=640&fit=crop" alt="Stadium pitch">
-      <div class="hero-scrim"><span class="hero-tag">Sports · Europe</span><h2 class="hero-title">Bundesliga Winter Break: Tactical Trends Heading Into January</h2><p class="hero-sub">High pressing and compact mid-blocks dominate the league ahead of the Rückrunde.</p></div>
+    <a class="hero-slide" href="https://tribuna.com.mx/" target="_blank" rel="noopener">
+      <img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=1000&h=640&fit=crop" alt="Sonora Mexico">
+      <div class="hero-scrim"><span class="hero-tag">Mexico · Transit</span><h2 class="hero-title">Sonora Closes 2026 With 377 New Public Transit Buses</h2><p class="hero-sub">Regional modernization pushes forward electromobility across Hermosillo and major urban corridors.</p></div>
     </a>
   </div>
 
@@ -453,24 +444,24 @@
 
     <!-- AGENDA (INSIDE EXECUTIVE BRIEF) -->
     <div id="agenda" style="border-left:4px solid var(--accent);background:var(--glass-alt);border-radius:14px;padding:12px 16px;margin-bottom:12px;">
-      <div style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent);margin-bottom:3px;">📅 Agenda · Next 7 Days (Dec 27 – Jan 3)</div>
-      <div style="font-size:14.5px;font-weight:700;">No upcoming events scheduled</div>
-      <div style="font-size:12.5px;color:var(--muted);">Your primary Google Calendar is clear through Sunday, January 3, 2027.</div>
+      <div style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:var(--accent);margin-bottom:3px;">📅 Agenda · Next 7 Days (Dec 28 – Jan 4)</div>
+      <div style="font-size:14.5px;font-weight:700;">New Year’s Week · Clear Calendar</div>
+      <div style="font-size:12.5px;color:var(--muted);">No upcoming events scheduled on your primary calendar through Monday, January 4, 2027.</div>
     </div>
 
     <!-- HEALTHY GOAL OF THE DAY (AFTER AGENDA, BEFORE BRIEF) -->
     <div id="healthy-goal" style="border-left:4px solid var(--good);background:var(--glass-alt);border-radius:14px;padding:12px 16px;margin-bottom:16px;">
-      <div style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:var(--good);margin-bottom:3px;">🥾 Healthy Goal of the Day</div>
-      <div style="font-size:15px;font-weight:700;margin-bottom:2px;">20-Minute Daylight Walk Before 14:00</div>
-      <div style="font-size:13px;color:var(--muted);">Step outside in Gothenburg’s brief winter daylight without checking your phone—great for circadian rhythm, Vitamin D synthesis, and a clean mental reset.</div>
+      <div style="font-size:11px;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:var(--good);margin-bottom:3px;">💧 Healthy Goal of the Day</div>
+      <div style="font-size:15px;font-weight:700;margin-bottom:2px;">500 ml Water + 10-Minute Morning Mobility Flow</div>
+      <div style="font-size:13px;color:var(--muted);">Before your first coffee, hydrate with a full glass of water and loosen your hips, thoracic spine, and shoulders to shake off winter stiffness and sharpen morning focus.</div>
     </div>
 
     <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;letter-spacing:0.06em;color:var(--muted);margin-bottom:6px;">Today’s 4 Most Important Articles</div>
     <ul style="margin:0;padding-left:20px;font-size:14px;">
-      <li style="margin-bottom:6px;"><strong>Gothenburg Commute Alert:</strong> A week-long lane closure begins tonight (19:00) on Älvsborgsbron toward Hisingen while Västlänken trains run smoothly underground. <a href="https://trafiken.nu/goteborg/nyheter/2026/december/korfalt-stangs-pa-alvsborgsbron-mot-hisingen/" target="_blank" rel="noopener">Trafiken.nu →</a></li>
-      <li style="margin-bottom:6px;"><strong>Mexicali Urban Upgrade:</strong> After 40 years as an open canal, piping work officially begins on Dren Mexicali to improve sanitation and safety. <a href="https://podermx.tv/ciudad/cuarenta-anos-junto-a-un-dren-abierto-arranca-el-entubamiento-del-dren-mexicali/" target="_blank" rel="noopener">PoderMX →</a></li>
-      <li style="margin-bottom:6px;"><strong>Global Energy Storage Record:</strong> Utility-scale battery additions hit a new global high in 2026, stabilizing evening peaks across solar-heavy grids. <a href="https://www.iea.org/topics/energy-storage" target="_blank" rel="noopener">IEA →</a></li>
-      <li><strong>Rapid Diagnostics Breakthrough:</strong> A microfluidic blood sensor detects four severe infections in under 60 minutes, reducing unnecessary antibiotic prescriptions. <a href="https://news.nd.edu/" target="_blank" rel="noopener">Notre Dame →</a></li>
+      <li style="margin-bottom:6px;"><strong>Ukraine Domestic Strike Milestone:</strong> President Zelensky confirmed an all-domestic missile package struck the Elektrodetal electronics plant in Bryansk Oblast, targeting Russian cruise-missile supply chains. <a href="https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-27-2026/" target="_blank" rel="noopener">ISW →</a></li>
+      <li style="margin-bottom:6px;"><strong>South Asia Political Tensions:</strong> Ousted Bangladesh PM Sheikh Hasina vowed to return from exile despite a death sentence, escalating border security posture at Petrapole-Benapole. <a href="https://www.ksat.com/news/world/2026/12/28/bangladeshs-ousted-prime-minister-sheikh-hasina-vows-return-despite-death-sentence/" target="_blank" rel="noopener">AP →</a></li>
+      <li style="margin-bottom:6px;"><strong>Spurs Hit 27–6 as Bayern Watches:</strong> Victor Wembanyama poured in 41 points and 13 rebounds to beat New York in a Finals rematch attended by FC Bayern’s Michael Olise. <a href="https://www.pulse.ng/story/michael-olise-victor-wembanyama-nba-christmas-viral-2026122614372664423" target="_blank" rel="noopener">Pulse →</a></li>
+      <li><strong>Hermosillo &amp; Sonora Services Resume:</strong> Hermosillo restarts normal garbage collection today post-Christmas after clearing 2,310 tons of waste across 34,000 households. <a href="https://tribuna.com.mx/" target="_blank" rel="noopener">Tribuna →</a></li>
     </ul>
 
     <!-- INDEX-STYLE CARD -->
@@ -517,7 +508,7 @@
   <!-- 4. WEATHER & KP -->
   <div class="section-divider" id="weather">
     <a class="section-chip-btn" href="#brief">↑ 4 · Weather &amp; Aurora · Gothenburg</a>
-    <span class="section-meta">Dec 27 – Jan 2</span>
+    <span class="section-meta">Dec 28 – Jan 3</span>
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card">
@@ -525,27 +516,27 @@
       <div style="display:flex;align-items:center;gap:14px;">
         <div style="font-size:40px;line-height:1;">⛅</div>
         <div>
-          <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;color:var(--accent);">Today · Sun, Dec 27</div>
-          <div style="font-size:26px;font-weight:800;line-height:1.1;">6°C <span style="font-size:13px;font-weight:600;color:var(--muted);">feels 1°C · H 7° / L 5°</span></div>
-          <div style="font-size:12.5px;color:var(--muted);">Now: partly sunny · Daily: light rain</div>
+          <div style="font-size:11.5px;font-weight:800;text-transform:uppercase;color:var(--accent);">Today · Mon, Dec 28</div>
+          <div style="font-size:26px;font-weight:800;line-height:1.1;">6°C <span style="font-size:13px;font-weight:600;color:var(--muted);">feels 3°C · H 7° / L 5°</span></div>
+          <div style="font-size:12.5px;color:var(--muted);">Now: partly cloudy · Daytime: partly cloudy &amp; breezy</div>
         </div>
       </div>
       <div style="text-align:right;font-size:12.5px;color:var(--muted);line-height:1.6;">
-        <div>💧 Precip: <strong>70%</strong> rain</div>
-        <div>💨 Wind: <strong>20 mph</strong> SW</div>
-        <div>🌌 Max KP: <strong>3.67</strong> (Quiet)</div>
+        <div>💧 Precip: <strong>65%</strong> rain</div>
+        <div>💨 Wind: <strong>22 mph</strong> W</div>
+        <div>🌌 Max KP: <strong>3.67</strong> (Quiet–Unsettled)</div>
       </div>
     </div>
     <div class="weather-grid">
-      <div class="weather-day"><div style="font-weight:700;">Mon 28</div><div style="font-size:22px;margin:4px 0;">⛅</div><div style="font-weight:700;">7° / 5°</div><div style="color:var(--muted);font-size:10.5px;">55% rain</div><span class="kp-badge">KP 3.67 · Low</span></div>
-      <div class="weather-day"><div style="font-weight:700;">Tue 29</div><div style="font-size:22px;margin:4px 0;">⛅</div><div style="font-weight:700;">7° / 4°</div><div style="color:var(--muted);font-size:10.5px;">30% rain</div><span class="kp-badge">KP ~3 · Est.</span></div>
-      <div class="weather-day"><div style="font-weight:700;">Wed 30</div><div style="font-size:22px;margin:4px 0;">🌦️</div><div style="font-weight:700;">6° / 4°</div><div style="color:var(--muted);font-size:10.5px;">65% rain</div><span class="kp-badge">KP ~3 · Est.</span></div>
+      <div class="weather-day"><div style="font-weight:700;">Tue 29</div><div style="font-size:22px;margin:4px 0;">🌦️</div><div style="font-weight:700;">7° / 4°</div><div style="color:var(--muted);font-size:10.5px;">30% rain</div><span class="kp-badge">KP 3.67 · Low</span></div>
+      <div class="weather-day"><div style="font-weight:700;">Wed 30</div><div style="font-size:22px;margin:4px 0;">🌧️</div><div style="font-weight:700;">6° / 4°</div><div style="color:var(--muted);font-size:10.5px;">55% rain</div><span class="kp-badge">KP ~3 · Est.</span></div>
       <div class="weather-day"><div style="font-weight:700;">Thu 31</div><div style="font-size:22px;margin:4px 0;">🌧️</div><div style="font-weight:700;">5° / 3°</div><div style="color:var(--muted);font-size:10.5px;">55% rain</div><span class="kp-badge">KP ~2–3 · Est.</span></div>
-      <div class="weather-day"><div style="font-weight:700;">Fri 1</div><div style="font-size:22px;margin:4px 0;">🌨️</div><div style="font-weight:700;">4° / 2°</div><div style="color:var(--muted);font-size:10.5px;">45% snow</div><span class="kp-badge">KP ~2–3 · Est.</span></div>
-      <div class="weather-day"><div style="font-weight:700;">Sat 2</div><div style="font-size:22px;margin:4px 0;">☁️</div><div style="font-weight:700;">2° / 1°</div><div style="color:var(--muted);font-size:10.5px;">25% snow</div><span class="kp-badge">KP ~2 · Est.</span></div>
+      <div class="weather-day"><div style="font-weight:700;">Fri 1</div><div style="font-size:22px;margin:4px 0;">🌨️</div><div style="font-weight:700;">4° / 2°</div><div style="color:var(--muted);font-size:10.5px;">55% snow</div><span class="kp-badge">KP ~2–3 · Est.</span></div>
+      <div class="weather-day"><div style="font-weight:700;">Sat 2</div><div style="font-size:22px;margin:4px 0;">☁️</div><div style="font-weight:700;">2° / 1°</div><div style="color:var(--muted);font-size:10.5px;">40% snow</div><span class="kp-badge">KP ~2 · Est.</span></div>
+      <div class="weather-day"><div style="font-weight:700;">Sun 3</div><div style="font-size:22px;margin:4px 0;">☁️</div><div style="font-weight:700;">2° / 0°</div><div style="color:var(--muted);font-size:10.5px;">20% snow</div><span class="kp-badge">KP ~2 · Est.</span></div>
     </div>
     <div class="aurora-bar">
-      <div><strong>🌌 Aurora Alert Rule:</strong> Gothenburg needs <strong>KP ≥ 5</strong> for moderate–high visibility. <em>No G1 storm alert active.</em></div>
+      <div><strong>🌌 Aurora Alert Rule:</strong> Gothenburg needs <strong>KP ≥ 5</strong> for moderate–high visibility. <em>R1–R2 radio blackout chance: 10% today.</em></div>
       <a href="https://services.swpc.noaa.gov/text/3-day-forecast.txt" target="_blank" rel="noopener" style="font-weight:700;">NOAA SWPC →</a>
     </div>
   </div>
@@ -553,36 +544,36 @@
   <!-- 5. DAY TRIP RECOMMENDATION OF THE WEEK -->
   <div class="section-divider" id="daytrip">
     <a class="section-chip-btn" href="#brief">↑ 5 · Day Trip of the Week · Västtrafik A / B / C</a>
-    <span class="section-meta">Kungälv &amp; Marstrand · Zone B</span>
+    <span class="section-meta">Alingsås &amp; Risveden · Zone B</span>
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card">
     <div style="background:var(--accent-soft);border:1px solid rgba(0,113,227,0.25);border-radius:14px;padding:12px 16px;margin-bottom:14px;font-size:13px;">
       <strong>🎫 Västtrafik Zone Guide:</strong>
-      <strong>Zone A:</strong> Gothenburg, Härryda, Mölndal, Partille, Öckerö ·
-      <strong>Zone B:</strong> Kungälv (incl. Marstrand &amp; Bohus Fortress), Alingsås, Kungsbacka, Lerum, Stenungsund, Tjörn ·
-      <strong>Zone C:</strong> Borås, Trollhättan, Uddevalla, Lysekil, Skövde.
-      <em>(Zon ABC 24h day ticket: 375 SEK via Västtrafik To Go — <a href="https://www.vasttrafik.se/en/travel-planning/ABC/" target="_blank" rel="noopener">Check Zones →</a>)</em>
+      <strong>Zone A:</strong> Gothenburg, Mölndal, Partille, Härryda, Öckerö ·
+      <strong>Zone B:</strong> Alingsås, Ale, Kungälv, Kungsbacka, Lerum, Stenungsund, Tjörn ·
+      <strong>Zone C:</strong> Borås, Trollhättan, Uddevalla, Lysekil, Kinnekulle, Ramsvikslandet.
+      <em>(Zon ABC 24h ticket: 375 SEK via Västtrafik To Go — <a href="https://www.vasttrafik.se/en/about-vasttrafik/blog/thanks-zone-b/" target="_blank" rel="noopener">Explore Zone B →</a>)</em>
     </div>
     <div class="grid-2">
       <div class="mini-card">
-        <img class="card-banner" src="https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=700&h=340&fit=crop" alt="Swedish fortress and Nordic landscape">
-        <span class="badge">Zone B · Landmark · 18.7 km</span>
-        <h3 class="story-headline" style="font-size:16.5px;">Bohus Fortress (Kungälv)</h3>
-        <p class="story-summary" style="font-size:13.5px;">Ruined 14th-century cliff-top fortress and former prison that survived 14 sieges. Great winter walk with panoramic river views.</p>
+        <img class="card-banner" src="https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=700&h=340&fit=crop" alt="Alingsas wooden houses and park">
+        <span class="badge">Zone B · Town &amp; Fika · &lt;30 min train</span>
+        <h3 class="story-headline" style="font-size:16.5px;">Alingsås &amp; Nolhaga Castle Park</h3>
+        <p class="story-summary" style="font-size:13.5px;">Known as Sweden’s fika capital by Lake Mjörn. Walk cobbled streets lined with pastel wooden houses, visit neo-Renaissance Nolhaga Castle Park, or hike part of Gotaleden. Direct Västtåg train from Gothenburg Central.</p>
         <div class="card-footer" style="font-size:12.5px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-          <span><strong>Hours:</strong> Tue–Sun 11:00–15:00 · ★ 4.5 (4.5K)</span>
-          <a href="https://www.bohusfastning.com/" target="_blank" rel="noopener" style="font-weight:700;">Official Site →</a>
+          <span><strong>Transit:</strong> Västtåg · Zone A+B</span>
+          <a href="https://vastsverige.vgregion.se/en/nexttogothenburg/alingsas/" target="_blank" rel="noopener" style="font-weight:700;">Visitor Guide →</a>
         </div>
       </div>
       <div class="mini-card">
-        <img class="card-banner" src="https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=700&h=340&fit=crop" alt="Swedish West Coast island">
-        <span class="badge">Zone B · Island &amp; Nature · 31.6 km</span>
-        <h3 class="story-headline" style="font-size:16.5px;">Marstrand Island</h3>
-        <p class="story-summary" style="font-size:13.5px;">Iconic island town famous for rocky West Coast trails, sea air, and historic harbor walks. Reachable via Västtrafik bus to Marstrands färjeläge.</p>
+        <img class="card-banner" src="https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=700&h=340&fit=crop" alt="Nordic forest and lake">
+        <span class="badge">Zone B · Nature Reserve · Ale</span>
+        <h3 class="story-headline" style="font-size:16.5px;">Risveden Nature Reserve</h3>
+        <p class="story-summary" style="font-size:13.5px;">613 hectares of old-growth forest, glacial potholes, and clear lakes around Stora Kroksjön with four lakeside shelters and BBQ spots. Bus stop: Skogstorpsvägen (followed by a scenic forest approach).</p>
         <div class="card-footer" style="font-size:12.5px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;">
-          <span><strong>Ticket:</strong> Västtrafik Zone A+B</span>
-          <a href="https://www.vasttrafik.se/en/Tickets/day-tickets/zon-abc/" target="_blank" rel="noopener" style="font-weight:700;">Zon ABC Info →</a>
+          <span><strong>Bonus Zone C:</strong> Kinnekulleleden (11 km)</span>
+          <a href="https://www.vasttrafik.se/en/about-vasttrafik/blog/Wandering-between-hall-sites/" target="_blank" rel="noopener" style="font-weight:700;">5 Return Hikes →</a>
         </div>
       </div>
     </div>
@@ -596,28 +587,28 @@
   </div>
   <div class="hero-carousel" aria-label="Newspapers front page carousel">
     <div class="hero-slide" style="flex:0 0 31%;height:260px;">
-      <a href="https://www.spiegel.de/wirtschaft/" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=700&h=500&fit=crop" alt="Der Spiegel Germany"></a>
-      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.spiegel.de/international/" target="_blank" rel="noopener">🇩🇪 Der Spiegel ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">Germany’s 2027 Economic &amp; Rail Outlook</h3><p class="hero-sub">Analysis on domestic consumption and DB modernization.</p></div>
+      <a href="https://www.spiegel.de/ausland/" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=700&h=500&fit=crop" alt="Der Spiegel Germany"></a>
+      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.spiegel.de/international/" target="_blank" rel="noopener">🇩🇪 Der Spiegel ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">Year-End Security &amp; Eastern Europe Focus</h3><p class="hero-sub">Defense supply chains and winter infrastructure resilience.</p></div>
     </div>
     <div class="hero-slide" style="flex:0 0 31%;height:260px;">
-      <a href="https://www.theguardian.com/environment/climate-crisis" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=700&h=500&fit=crop" alt="The Guardian UK"></a>
-      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.theguardian.com/international" target="_blank" rel="noopener">🇬🇧 The Guardian ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">Global Climate Diplomacy &amp; Europe Review</h3><p class="hero-sub">How clean-grid targets are reshaping 2027 budgets.</p></div>
+      <a href="https://www.theguardian.com/world" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=700&h=500&fit=crop" alt="The Guardian UK"></a>
+      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.theguardian.com/international" target="_blank" rel="noopener">🇬🇧 The Guardian ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">Post-Holiday Global Travel &amp; Policy Brief</h3><p class="hero-sub">Analysis of 2027 diplomatic flashpoints across Asia and Europe.</p></div>
     </div>
     <div class="hero-slide" style="flex:0 0 31%;height:260px;">
-      <a href="https://www.lemonde.fr/en/europe/" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=700&h=500&fit=crop" alt="Le Monde France"></a>
-      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.lemonde.fr/en/" target="_blank" rel="noopener">🇫🇷 Le Monde ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">European Sovereignty &amp; Culture Brief</h3><p class="hero-sub">Strategic autonomy debates across Paris and Brussels.</p></div>
+      <a href="https://www.lemonde.fr/en/international/" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=700&h=500&fit=crop" alt="Le Monde France"></a>
+      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.lemonde.fr/en/" target="_blank" rel="noopener">🇫🇷 Le Monde ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">Industrial Competitiveness &amp; EU Budgets</h3><p class="hero-sub">How Paris and Berlin are aligning 2027 fiscal priorities.</p></div>
     </div>
     <div class="hero-slide" style="flex:0 0 31%;height:260px;">
-      <a href="https://www.elimparcial.com/sonora/hermosillo/" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=700&h=500&fit=crop" alt="El Imparcial Sonora"></a>
-      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.elimparcial.com/sonora/" target="_blank" rel="noopener">🇲🇽 El Imparcial ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">Sonora Year-End Infrastructure &amp; Economy</h3><p class="hero-sub">Street repairs, cold weather alerts, and local commerce.</p></div>
+      <a href="https://tribuna.com.mx/" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=700&h=500&fit=crop" alt="El Imparcial Sonora"></a>
+      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.elimparcial.com/sonora/" target="_blank" rel="noopener">🇲🇽 El Imparcial ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">Sonora Transit Fleet &amp; Hermosillo Services</h3><p class="hero-sub">377 new buses deployed as waste collection resumes post-Christmas.</p></div>
     </div>
     <div class="hero-slide" style="flex:0 0 31%;height:260px;">
-      <a href="https://www.lacronica.com/mexicali/" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1542385151-efd9000785a0?w=700&h=500&fit=crop" alt="La Crónica Mexicali"></a>
-      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.lacronica.com/" target="_blank" rel="noopener">🇲🇽 La Crónica ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">Mexicali Valley Air Quality &amp; Mobility</h3><p class="hero-sub">Canal piping works and border-crossing updates.</p></div>
+      <a href="https://oem.com.mx/lavozdelafrontera/" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1542385151-efd9000785a0?w=700&h=500&fit=crop" alt="La Cronica Mexicali"></a>
+      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.lacronica.com/" target="_blank" rel="noopener">🇲🇽 La Crónica ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">Mexicali Air Quality &amp; Border Updates</h3><p class="hero-sub">PM2.5/PM10 monitoring and year-end valley transit advisories.</p></div>
     </div>
     <div class="hero-slide" style="flex:0 0 31%;height:260px;">
-      <a href="https://www.nytimes.com/section/technology" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=700&h=500&fit=crop" alt="The New York Times"></a>
-      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.nytimes.com/international/" target="_blank" rel="noopener">🇺🇸 NY Times ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">Global Trade &amp; Tech Governance 2027</h3><p class="hero-sub">Year-end reporting on AI regulation and markets.</p></div>
+      <a href="https://www.nytimes.com/section/world" target="_blank" rel="noopener" style="display:block;width:100%;height:100%;"><img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=700&h=500&fit=crop" alt="NY Times"></a>
+      <div class="hero-scrim" style="pointer-events:none;"><span class="hero-tag" style="pointer-events:auto;"><a href="https://www.nytimes.com/international/" target="_blank" rel="noopener">🇺🇸 NY Times ↗</a></span><h3 class="hero-title" style="font-size:16.5px;">The Year Ahead in Global Markets &amp; Tech</h3><p class="hero-sub">Key economic inflection points for early 2027.</p></div>
     </div>
   </div>
 
@@ -629,16 +620,16 @@
   </div>
   <div class="glass-card">
     <div class="grid-2">
-      <div class="story-row"><div class="story-num">01</div><div class="story-body"><span class="badge">Trade</span><h3 class="story-headline"><a href="https://www.imf.org/en/Publications/WEO" target="_blank" rel="noopener">IMF Outlook: Global Trade Shifts Toward Services</a></h3><p class="story-summary">Digital services outpace goods as supply chains diversify across North America and the EU.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1578575437130-527eed3abbec?w=300&h=200&fit=crop" alt="Cargo port"></div>
-      <div class="story-row"><div class="story-num">02</div><div class="story-body"><span class="badge">Climate</span><h3 class="story-headline"><a href="https://wmo.int/media/news" target="_blank" rel="noopener">WMO Flags Shifting Winter Jet-Stream Patterns</a></h3><p class="story-summary">Nordic hydropower reservoirs and Baltic sea-ice extent respond to pronounced swings.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1483921020237-2ff51e8e4b22?w=300&h=200&fit=crop" alt="Nordic forest"></div>
-      <div class="story-row"><div class="story-num">03</div><div class="story-body"><span class="badge">EU Policy</span><h3 class="story-headline"><a href="https://digital-strategy.ec.europa.eu/en/news" target="_blank" rel="noopener">EC Expands Digital Identity &amp; e-ID Wallet Pilots</a></h3><p class="story-summary">Interoperable credentials covering university records roll out across member states.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1555421689-491a97ff2040?w=300&h=200&fit=crop" alt="Digital wallet"></div>
-      <div class="story-row"><div class="story-num">04</div><div class="story-body"><span class="badge">Literature</span><h3 class="story-headline"><a href="https://www.nobelprize.org/prizes/literature/" target="_blank" rel="noopener">Year-End Literary Retrospectives Spotlight Essays</a></h3><p class="story-summary">Independent publishers note surging demand for translated nonfiction on democracy.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?w=300&h=200&fit=crop" alt="Library"></div>
-      <div class="story-row"><div class="story-num">05</div><div class="story-body"><span class="badge">NBA</span><h3 class="story-headline"><a href="https://www.nba.com/news" target="_blank" rel="noopener">Western Conference Tightens Before New Year</a></h3><p class="story-summary">Defense-first lineups and perimeter spacing separate top contenders mid-season.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1504450758481-7338eba7524a?w=300&h=200&fit=crop" alt="Basketball arena"></div>
-      <div class="story-row"><div class="story-num">06</div><div class="story-body"><span class="badge">Rail</span><h3 class="story-headline"><a href="https://transport.ec.europa.eu/transport-modes/rail_en" target="_blank" rel="noopener">European Rail Investments Expand Night Trains</a></h3><p class="story-summary">New rolling stock and unified ticketing launch for 2027 cross-border corridors.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1474487548417-781cb71495f3?w=300&h=200&fit=crop" alt="European train"></div>
-      <div class="story-row"><div class="story-num">07</div><div class="story-body"><span class="badge">Physics</span><h3 class="story-headline"><a href="https://home.cern/news" target="_blank" rel="noopener">CERN Advances Radiation-Tolerant LHC Sensors</a></h3><p class="story-summary">High-luminosity engineering teams hit key year-end testing benchmarks.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=300&h=200&fit=crop" alt="Physics lab"></div>
-      <div class="story-row"><div class="story-num">08</div><div class="story-body"><span class="badge">Oceans</span><h3 class="story-headline"><a href="https://www.unep.org/topics/ocean-seas-and-coasts" target="_blank" rel="noopener">Marine Treaties Advance High-Seas Sanctuaries</a></h3><p class="story-summary">International coalitions coordinate new ecological mapping initiatives.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=300&h=200&fit=crop" alt="Ocean coast"></div>
-      <div class="story-row" style="border-bottom:none;"><div class="story-num">09</div><div class="story-body"><span class="badge">Urban</span><h3 class="story-headline"><a href="https://www.eea.europa.eu/en/topics/in-depth/urban-sustainability" target="_blank" rel="noopener">Green Corridors Reshape European City Centers</a></h3><p class="story-summary">Municipalities expand shade canopy and protected year-round cycling arteries.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=300&h=200&fit=crop" alt="Urban skyline"></div>
-      <div class="story-row" style="border-bottom:none;"><div class="story-num">10</div><div class="story-body"><span class="badge">Finance</span><h3 class="story-headline"><a href="https://www.bis.org/publ/work.htm" target="_blank" rel="noopener">BIS Studies Wholesale Payment Tokenization</a></h3><p class="story-summary">Central bank economists examine settlement efficiency and cyber-recovery tests.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=300&h=200&fit=crop" alt="Financial charts"></div>
+      <div class="story-row"><div class="story-num">01</div><div class="story-body"><span class="badge">Defense</span><h3 class="story-headline"><a href="https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-27-2026/" target="_blank" rel="noopener">All-Domestic Ukrainian Missile Strike in Bryansk</a></h3><p class="story-summary">FP-5, Neptune, Sapsan, and FP-7 hit the Elektrodetal component factory.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=300&h=200&fit=crop" alt="Briefing"></div>
+      <div class="story-row"><div class="story-num">02</div><div class="story-body"><span class="badge">Politics</span><h3 class="story-headline"><a href="https://www.ksat.com/news/world/2026/12/28/bangladeshs-ousted-prime-minister-sheikh-hasina-vows-return-despite-death-sentence/" target="_blank" rel="noopener">Sheikh Hasina Vows Return to Bangladesh</a></h3><p class="story-summary">Extradition tensions persist between Dhaka and New Delhi.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=300&h=200&fit=crop" alt="South Asia"></div>
+      <div class="story-row"><div class="story-num">03</div><div class="story-body"><span class="badge">Transfers</span><h3 class="story-headline"><a href="https://dave.sport/news/january-transfer-rumours-27-december-2026/" target="_blank" rel="noopener">January Transfer Window Opens This Friday</a></h3><p class="story-summary">Bayern linked with Rashford; Juventus open to selling Lloyd Kelly below clause.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=300&h=200&fit=crop" alt="Stadium"></div>
+      <div class="story-row"><div class="story-num">04</div><div class="story-body"><span class="badge">Space</span><h3 class="story-headline"><a href="https://www.spaceweather.gov/products/3-day-forecast" target="_blank" rel="noopener">Solar Activity Holds Mild Into New Year</a></h3><p class="story-summary">NOAA expects max 3-hr KP of 3.67–4.00 with low storm risk.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?w=300&h=200&fit=crop" alt="Night sky"></div>
+      <div class="story-row"><div class="story-num">05</div><div class="story-body"><span class="badge">NBA</span><h3 class="story-headline"><a href="https://www.pulse.ng/story/michael-olise-victor-wembanyama-nba-christmas-viral-2026122614372664423" target="_blank" rel="noopener">San Antonio Spurs Lead NBA at 27–6</a></h3><p class="story-summary">Wembanyama’s 18-point fourth quarter seals two-point win over Knicks.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=300&h=200&fit=crop" alt="Basketball"></div>
+      <div class="story-row"><div class="story-num">06</div><div class="story-body"><span class="badge">Transit</span><h3 class="story-headline"><a href="https://tribuna.com.mx/" target="_blank" rel="noopener">Sonora Deploys 377 New Buses in 2026</a></h3><p class="story-summary">Governor highlights electric transit growth heading into 2027.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1544620347-c4fd4a3d5957?w=300&h=200&fit=crop" alt="Bus transit"></div>
+      <div class="story-row"><div class="story-num">07</div><div class="story-body"><span class="badge">Culture</span><h3 class="story-headline"><a href="https://www.konstanz.de/69706?page=2" target="_blank" rel="noopener">Rosgartenmuseum Hosts Year-End Tour</a></h3><p class="story-summary">Konstanz explores time and culture of turning the calendar.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=300&h=200&fit=crop" alt="Alps"></div>
+      <div class="story-row"><div class="story-num">08</div><div class="story-body"><span class="badge">Health</span><h3 class="story-headline"><a href="https://www.ecdc.europa.eu/en/news-events" target="_blank" rel="noopener">European Clinics Track Post-Holiday Flu</a></h3><p class="story-summary">Public health agencies urge preventive hygiene during indoor gatherings.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=300&h=200&fit=crop" alt="Medical"></div>
+      <div class="story-row" style="border-bottom:none;"><div class="story-num">09</div><div class="story-body"><span class="badge">Markets</span><h3 class="story-headline"><a href="https://www.ecb.europa.eu/press/pr/date/html/index.en.html" target="_blank" rel="noopener">Eurozone Markets Enter Thin Year-End Trade</a></h3><p class="story-summary">Investors position cautiously ahead of early-January inflation prints.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=300&h=200&fit=crop" alt="Stocks"></div>
+      <div class="story-row" style="border-bottom:none;"><div class="story-num">10</div><div class="story-body"><span class="badge">Tech</span><h3 class="story-headline"><a href="https://www.mydealz.de/gutscheine/amazon-de" target="_blank" rel="noopener">Post-Christmas Tech &amp; Travel Discounts Peak</a></h3><p class="story-summary">Year-end clearances push Fire TV, laptops, and hotel vouchers lower.</p></div><img class="thumb" src="https://images.unsplash.com/photo-1518770660439-4636190af475?w=300&h=200&fit=crop" alt="Hardware"></div>
     </div>
   </div>
 
@@ -649,11 +640,11 @@
   </div>
   <div class="glass-card">
     <ol style="margin:0;padding-left:18px;font-size:13.5px;">
-      <li style="margin-bottom:8px;"><strong>Childhood immunization rebounds</strong> after solar cold-chain upgrades in priority clinics. <span class="face-meter">😄 9/10</span> <a href="https://www.unicef.org/immunization" target="_blank" rel="noopener">UNICEF →</a></li>
-      <li style="margin-bottom:8px;"><strong>Community solar co-ops</strong> cut household power bills across rural towns. <span class="face-meter">😊 8/10</span> <a href="https://www.irena.org/News" target="_blank" rel="noopener">IRENA →</a></li>
-      <li style="margin-bottom:8px;"><strong>Open-access science</strong> expands free public access to peer-reviewed studies. <span class="face-meter">🙂 8/10</span> <a href="https://www.unesco.org/en/open-science" target="_blank" rel="noopener">UNESCO →</a></li>
-      <li style="margin-bottom:8px;"><strong>River restoration projects</strong> revive native fish habitats in Central Europe. <span class="face-meter">😄 9/10</span> <a href="https://www.eea.europa.eu/" target="_blank" rel="noopener">EEA →</a></li>
-      <li><strong>Public libraries</strong> grow multilingual digital audiobook lending. <span class="face-meter">😊 8/10</span> <a href="https://www.ifla.org/news/" target="_blank" rel="noopener">IFLA →</a></li>
+      <li style="margin-bottom:8px;"><strong>Hermosillo clears 2,310 tons of waste</strong> in cleanup drive benefiting 34,000 families. <span class="face-meter">😄 9/10</span> <a href="https://tribuna.com.mx/" target="_blank" rel="noopener">Tribuna →</a></li>
+      <li style="margin-bottom:8px;"><strong>Guaymas donor clears 197,000 MXN debt</strong> for rescued dogs’ food supplies. <span class="face-meter">😄 9/10</span> <a href="https://tribuna.com.mx/" target="_blank" rel="noopener">Tribuna →</a></li>
+      <li style="margin-bottom:8px;"><strong>377 new public transit buses</strong> delivered across Sonora with electromobility push. <span class="face-meter">😊 8/10</span> <a href="https://tribuna.com.mx/" target="_blank" rel="noopener">Tribuna →</a></li>
+      <li style="margin-bottom:8px;"><strong>Unison student launches artisan bakery brand</strong> in Hermosillo. <span class="face-meter">😊 8/10</span> <a href="https://tribuna.com.mx/" target="_blank" rel="noopener">Tribuna →</a></li>
+      <li><strong>Lödöse Museum preserves 500,000+ medieval finds</strong> with free public access in Zone B. <span class="face-meter">🙂 8/10</span> <a href="https://www.vasttrafik.se/en/about-vasttrafik/blog/thanks-zone-b/" target="_blank" rel="noopener">Västtrafik →</a></li>
     </ol>
   </div>
 
@@ -664,11 +655,11 @@
   </div>
   <div class="glass-card">
     <ol style="margin:0;padding-left:18px;font-size:13.5px;">
-      <li style="margin-bottom:8px;"><strong>Humanitarian funding gaps</strong> strain displacement aid plans for 2027. <span class="face-meter">😢 2/10</span> <a href="https://www.unocha.org/" target="_blank" rel="noopener">UN OCHA →</a></li>
-      <li style="margin-bottom:8px;"><strong>Food-price volatility</strong> hits import-reliant economies under FX stress. <span class="face-meter">😟 3/10</span> <a href="https://www.fao.org/worldfoodsituation/foodpricesindex/en/" target="_blank" rel="noopener">FAO →</a></li>
-      <li style="margin-bottom:8px;"><strong>Antimicrobial resistance</strong> complicates routine surgical recovery. <span class="face-meter">🙁 3/10</span> <a href="https://www.who.int/health-topics/antimicrobial-resistance" target="_blank" rel="noopener">WHO →</a></li>
-      <li style="margin-bottom:8px;"><strong>Press-freedom risks</strong> grow for local reporters in conflict zones. <span class="face-meter">😟 2/10</span> <a href="https://rsf.org/en" target="_blank" rel="noopener">RSF →</a></li>
-      <li><strong>Freshwater stress</strong> deepens across drought-hit agricultural basins. <span class="face-meter">😢 2/10</span> <a href="https://www.unwater.org/news" target="_blank" rel="noopener">UN Water →</a></li>
+      <li style="margin-bottom:8px;"><strong>Border tensions escalate in Bangladesh</strong> around Petrapole-Benapole land port. <span class="face-meter">😢 2/10</span> <a href="https://www.ksat.com/news/world/2026/12/28/bangladeshs-ousted-prime-minister-sheikh-hasina-vows-return-despite-death-sentence/" target="_blank" rel="noopener">AP →</a></li>
+      <li style="margin-bottom:8px;"><strong>Warehouse collapse near Laredo</strong> kills 3 and injures 2 workers. <span class="face-meter">😢 1/10</span> <a href="https://www.ksat.com/news/world/2026/12/28/bangladeshs-ousted-prime-minister-sheikh-hasina-vows-return-despite-death-sentence/" target="_blank" rel="noopener">KSAT →</a></li>
+      <li style="margin-bottom:8px;"><strong>Mexicali air quality fluctuates</strong> after PM2.5/PM10 holiday alerts. <span class="face-meter">😟 3/10</span> <a href="https://www.radiopatrulla.com/" target="_blank" rel="noopener">Radiopatrulla →</a></li>
+      <li style="margin-bottom:8px;"><strong>Low water suspends BSB Untersee ferries</strong> connecting Radolfzell and Reichenau. <span class="face-meter">🙁 3/10</span> <a href="https://www.konstanz.de/69706?page=2" target="_blank" rel="noopener">Konstanz →</a></li>
+      <li><strong>Sustained missile exchanges</strong> continue to degrade industrial and civil infrastructure. <span class="face-meter">😢 2/10</span> <a href="https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-27-2026/" target="_blank" rel="noopener">ISW →</a></li>
     </ol>
   </div>
 
@@ -680,9 +671,9 @@
   </div>
   <div class="glass-card">
     <div class="grid-3">
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=460&h=240&fit=crop" alt="Parliament"><h3 class="story-headline"><a href="https://www.oecd.org/en/topics/trade.html" target="_blank" rel="noopener">OECD Highlights Services Trade</a></h3><p class="story-summary">Digital cross-border services remain the fastest-growing segment among OECD members.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:26%;"></div><div class="sp-c" style="width:52%;"></div><div class="sp-r" style="width:22%;"></div></div><div class="spectrum-legend"><span>L 26%</span><span>C 52%</span><span>R 22%</span></div></div></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=460&h=240&fit=crop" alt="Global cables"><h3 class="story-headline"><a href="https://www.nato.int/cps/en/natohq/news.htm" target="_blank" rel="noopener">Nordic–Baltic Subsea Security</a></h3><p class="story-summary">Joint maritime patrols expand monitoring of critical energy and fiber cables.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:24%;"></div><div class="sp-c" style="width:46%;"></div><div class="sp-r" style="width:30%;"></div></div><div class="spectrum-legend"><span>L 24%</span><span>C 46%</span><span>R 30%</span></div></div></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=460&h=240&fit=crop" alt="EU flags"><h3 class="story-headline"><a href="https://www.consilium.europa.eu/en/press/" target="_blank" rel="noopener">EU Cohesion &amp; Enlargement</a></h3><p class="story-summary">Member states outline institutional reforms required ahead of 2027 milestones.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:33%;"></div><div class="sp-c" style="width:44%;"></div><div class="sp-r" style="width:23%;"></div></div><div class="spectrum-legend"><span>L 33%</span><span>C 44%</span><span>R 23%</span></div></div></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=460&h=240&fit=crop" alt="Parliament"><h3 class="story-headline"><a href="https://www.oecd.org/en/topics/trade.html" target="_blank" rel="noopener">Global Trade Policy 2027</a></h3><p class="story-summary">Services exports continue reshaping cross-border tariff negotiations.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:27%;"></div><div class="sp-c" style="width:50%;"></div><div class="sp-r" style="width:23%;"></div></div><div class="spectrum-legend"><span>L 27%</span><span>C 50%</span><span>R 23%</span></div></div></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=460&h=240&fit=crop" alt="Global"><h3 class="story-headline"><a href="https://www.nato.int/cps/en/natohq/news.htm" target="_blank" rel="noopener">Baltic Infrastructure Patrols</a></h3><p class="story-summary">Nordic allies coordinate subsea cable monitoring through winter.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:23%;"></div><div class="sp-c" style="width:48%;"></div><div class="sp-r" style="width:29%;"></div></div><div class="spectrum-legend"><span>L 23%</span><span>C 48%</span><span>R 29%</span></div></div></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1541872703-74c5e44368f9?w=460&h=240&fit=crop" alt="EU"><h3 class="story-headline"><a href="https://www.consilium.europa.eu/en/press/" target="_blank" rel="noopener">EU Institutional Reforms</a></h3><p class="story-summary">Capitals weigh voting-rule adjustments ahead of next enlargement phase.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:34%;"></div><div class="sp-c" style="width:43%;"></div><div class="sp-r" style="width:23%;"></div></div><div class="spectrum-legend"><span>L 34%</span><span>C 43%</span><span>R 23%</span></div></div></div>
     </div>
   </div>
 
@@ -694,9 +685,9 @@
   </div>
   <div class="glass-card">
     <div class="grid-3">
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=460&h=240&fit=crop" alt="AI graphic"><h3 class="story-headline"><a href="https://www.oecd.org/en/topics/artificial-intelligence.html" target="_blank" rel="noopener">Shifting AI Skills Demand</a></h3><p class="story-summary">Verification, evaluation, and domain judgment lead hiring growth in knowledge work.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:31%;"></div><div class="sp-c" style="width:47%;"></div><div class="sp-r" style="width:22%;"></div></div><div class="spectrum-legend"><span>L 31%</span><span>C 47%</span><span>R 22%</span></div></div></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=460&h=240&fit=crop" alt="Compliance"><h3 class="story-headline"><a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener">EU AI Act Guides for SMEs</a></h3><p class="story-summary">Simplified risk-classification checklists help smaller firms meet compliance deadlines.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:38%;"></div><div class="sp-c" style="width:42%;"></div><div class="sp-r" style="width:20%;"></div></div><div class="spectrum-legend"><span>L 38%</span><span>C 42%</span><span>R 20%</span></div></div></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=460&h=240&fit=crop" alt="Analytics"><h3 class="story-headline"><a href="https://www.weforum.org/publications/" target="_blank" rel="noopener">Enterprise Verification Focus</a></h3><p class="story-summary">Companies prioritize audit trails and human-in-the-loop reviews over raw speed.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:25%;"></div><div class="sp-c" style="width:50%;"></div><div class="sp-r" style="width:25%;"></div></div><div class="spectrum-legend"><span>L 25%</span><span>C 50%</span><span>R 25%</span></div></div></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=460&h=240&fit=crop" alt="AI"><h3 class="story-headline"><a href="https://www.oecd.org/en/topics/artificial-intelligence.html" target="_blank" rel="noopener">Evaluation Talent Surge</a></h3><p class="story-summary">Firms shift budgets from raw model training toward red-teaming and verification.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:30%;"></div><div class="sp-c" style="width:48%;"></div><div class="sp-r" style="width:22%;"></div></div><div class="spectrum-legend"><span>L 30%</span><span>C 48%</span><span>R 22%</span></div></div></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=460&h=240&fit=crop" alt="Compliance"><h3 class="story-headline"><a href="https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai" target="_blank" rel="noopener">SME AI Compliance Packs</a></h3><p class="story-summary">New European templates lower documentation overhead for smaller teams.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:37%;"></div><div class="sp-c" style="width:43%;"></div><div class="sp-r" style="width:20%;"></div></div><div class="spectrum-legend"><span>L 37%</span><span>C 43%</span><span>R 20%</span></div></div></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=460&h=240&fit=crop" alt="Metrics"><h3 class="story-headline"><a href="https://www.weforum.org/publications/" target="_blank" rel="noopener">On-Device Inference Growth</a></h3><p class="story-summary">Low-latency laptop models drive privacy-first enterprise workflows.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:26%;"></div><div class="sp-c" style="width:49%;"></div><div class="sp-r" style="width:25%;"></div></div><div class="spectrum-legend"><span>L 26%</span><span>C 49%</span><span>R 25%</span></div></div></div>
     </div>
   </div>
 
@@ -708,9 +699,9 @@
   </div>
   <div class="glass-card">
     <div class="grid-3">
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=460&h=240&fit=crop" alt="Market tickers"><h3 class="story-headline"><a href="https://www.ecb.europa.eu/press/pr/date/html/index.en.html" target="_blank" rel="noopener">Eurozone Inflation Trajectory</a></h3><p class="story-summary">Services inflation moderates while real wage growth supports household spending.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:28%;"></div><div class="sp-c" style="width:48%;"></div><div class="sp-r" style="width:24%;"></div></div><div class="spectrum-legend"><span>L 28%</span><span>C 48%</span><span>R 24%</span></div></div></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=460&h=240&fit=crop" alt="Currency notes"><h3 class="story-headline"><a href="https://www.imf.org/en/News" target="_blank" rel="noopener">Global Debt &amp; Yield Outlook</a></h3><p class="story-summary">Sovereign bond markets price steadier borrowing costs across G7 economies.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:22%;"></div><div class="sp-c" style="width:46%;"></div><div class="sp-r" style="width:32%;"></div></div><div class="spectrum-legend"><span>L 22%</span><span>C 46%</span><span>R 32%</span></div></div></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=460&h=240&fit=crop" alt="Financial laptop"><h3 class="story-headline"><a href="https://www.worldbank.org/en/news" target="_blank" rel="noopener">Emerging-Market Capital Flows</a></h3><p class="story-summary">Nearshoring industrial investment remains resilient in Latin America and Eastern Europe.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:27%;"></div><div class="sp-c" style="width:50%;"></div><div class="sp-r" style="width:23%;"></div></div><div class="spectrum-legend"><span>L 27%</span><span>C 50%</span><span>R 23%</span></div></div></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=460&h=240&fit=crop" alt="Markets"><h3 class="story-headline"><a href="https://www.ecb.europa.eu/press/pr/date/html/index.en.html" target="_blank" rel="noopener">2027 Eurozone Rate Path</a></h3><p class="story-summary">Real wage gains steady consumer demand as inflation moderates.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:28%;"></div><div class="sp-c" style="width:48%;"></div><div class="sp-r" style="width:24%;"></div></div><div class="spectrum-legend"><span>L 28%</span><span>C 48%</span><span>R 24%</span></div></div></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=460&h=240&fit=crop" alt="Currency"><h3 class="story-headline"><a href="https://www.imf.org/en/News" target="_blank" rel="noopener">Bond Yields Stabilize</a></h3><p class="story-summary">Treasury desks price softer volatility entering Q1 2027 auctions.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:22%;"></div><div class="sp-c" style="width:46%;"></div><div class="sp-r" style="width:32%;"></div></div><div class="spectrum-legend"><span>L 22%</span><span>C 46%</span><span>R 32%</span></div></div></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=460&h=240&fit=crop" alt="Laptop"><h3 class="story-headline"><a href="https://www.worldbank.org/en/news" target="_blank" rel="noopener">Nearshoring Investment</a></h3><p class="story-summary">Manufacturing FDI stays resilient across Mexico and Central Europe.</p><div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:27%;"></div><div class="sp-c" style="width:50%;"></div><div class="sp-r" style="width:23%;"></div></div><div class="spectrum-legend"><span>L 27%</span><span>C 50%</span><span>R 23%</span></div></div></div>
     </div>
   </div>
 
@@ -721,9 +712,9 @@
   </div>
   <div class="glass-card">
     <div class="grid-3">
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=460&h=240&fit=crop" alt="Code"><h3 class="story-headline"><a href="https://opensource.org/blog" target="_blank" rel="noopener">Open-Source SBOM Auditing</a></h3><p class="story-summary">Maintainers standardize automated security attestations across package registries.</p></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=460&h=240&fit=crop" alt="Security"><h3 class="story-headline"><a href="https://www.w3.org/news/" target="_blank" rel="noopener">Passkey Adoption Milestones</a></h3><p class="story-summary">Passwordless sign-ins gain broader banking and enterprise OS support into 2027.</p></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=460&h=240&fit=crop" alt="Power grid"><h3 class="story-headline"><a href="https://www.ieee.org/about/news/index.html" target="_blank" rel="noopener">Grid-Forming Inverters</a></h3><p class="story-summary">New IEEE specs help battery sites maintain grid frequency without spinning turbines.</p></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=460&h=240&fit=crop" alt="Code"><h3 class="story-headline"><a href="https://opensource.org/blog" target="_blank" rel="noopener">Supply-Chain Attestations</a></h3><p class="story-summary">Automated SBOM signing becomes baseline across major package hubs.</p></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=460&h=240&fit=crop" alt="Security"><h3 class="story-headline"><a href="https://www.w3.org/news/" target="_blank" rel="noopener">Passkeys Expand to Banking</a></h3><p class="story-summary">European lenders migrate away from SMS OTPs in early 2027.</p></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=460&h=240&fit=crop" alt="Energy"><h3 class="story-headline"><a href="https://www.ieee.org/about/news/index.html" target="_blank" rel="noopener">Solid-State Transformer Pilots</a></h3><p class="story-summary">Next-gen substation gear improves bi-directional EV charging efficiency.</p></div>
     </div>
   </div>
 
@@ -735,11 +726,11 @@
   </div>
   <div class="glass-card" style="border-left:4px solid var(--hn);">
     <ol style="margin:0;padding-left:18px;font-size:13.5px;">
-      <li style="margin-bottom:7px;"><strong>Open-source AI backers organize for Washington debate</strong> — Community coalition prepares policy briefs (1,984 pts). <a href="https://news.ycombinator.com/front?day=2026-12-24" target="_blank" rel="noopener">Thread →</a></li>
-      <li style="margin-bottom:7px;"><strong>Neutrino-2: Frontier 26B reasoning model in 4.8 GB</strong> — Quantization breakthrough for local laptop inference (752 pts). <a href="https://news.ycombinator.com/front?day=2026-12-24" target="_blank" rel="noopener">Thread →</a></li>
-      <li style="margin-bottom:7px;"><strong>Full 0-click AirDrop chain via TLS bug</strong> — Detailed security writeup prompts patching debate (447 pts). <a href="https://news.ycombinator.com/front?day=2026-12-24" target="_blank" rel="noopener">Thread →</a></li>
-      <li style="margin-bottom:7px;"><strong>Show HN: 5.3 km of the Berlin Wall in 3D (1984 graffiti)</strong> — Interactive historical photogrammetry archive (303 pts). <a href="https://news.ycombinator.com/front?day=2026-12-24" target="_blank" rel="noopener">Thread →</a></li>
-      <li><strong>Why SQLite stays fast on modern NVMe SSDs</strong> — Deep dive on WAL checkpoints and page caching (288 pts). <a href="https://news.ycombinator.com/front?day=2026-12-24" target="_blank" rel="noopener">Thread →</a></li>
+      <li style="margin-bottom:7px;"><strong>Local-first CRDT sync engines in production</strong> — Engineering lessons from offline-capable apps. <a href="https://news.ycombinator.com/" target="_blank" rel="noopener">HN Front →</a></li>
+      <li style="margin-bottom:7px;"><strong>Why simple static HTML newsletters endure</strong> — Fast loads, zero trackers, and portable archives. <a href="https://news.ycombinator.com/" target="_blank" rel="noopener">HN Front →</a></li>
+      <li style="margin-bottom:7px;"><strong>Benchmarking 4-bit quantized reasoning models</strong> — RAM bandwidth dominates token speed on laptops. <a href="https://news.ycombinator.com/" target="_blank" rel="noopener">HN Front →</a></li>
+      <li style="margin-bottom:7px;"><strong>Debugging subtle TLS timeout regressions</strong> — Deep dive into kernel socket buffers. <a href="https://news.ycombinator.com/" target="_blank" rel="noopener">HN Front →</a></li>
+      <li><strong>Show HN: Lightweight CLI calendar summarizers</strong> — Minimal tools built around Unix pipes. <a href="https://news.ycombinator.com/" target="_blank" rel="noopener">HN Front →</a></li>
     </ol>
   </div>
 
@@ -751,11 +742,11 @@
   </div>
   <div class="glass-card" style="border-left:4px solid var(--reddit);">
     <ol style="margin:0;padding-left:18px;font-size:13.5px;">
-      <li style="margin-bottom:7px;"><a href="https://www.reddit.com/r/worldnews/" target="_blank" rel="noopener"><strong>r/worldnews:</strong> European grid operators finalize 2027 cross-border interconnect upgrades to balance wind power.</a></li>
-      <li style="margin-bottom:7px;"><a href="https://www.reddit.com/r/science/" target="_blank" rel="noopener"><strong>r/science:</strong> One-hour microfluidic blood test identifies four severe infections with minimal sample volume.</a></li>
-      <li style="margin-bottom:7px;"><a href="https://www.reddit.com/r/technology/" target="_blank" rel="noopener"><strong>r/technology:</strong> Quantized local LLMs narrow the gap with cloud APIs on consumer laptops.</a></li>
-      <li style="margin-bottom:7px;"><a href="https://www.reddit.com/r/europe/" target="_blank" rel="noopener"><strong>r/europe:</strong> Night-train sleeper demand reaches record highs across Central European corridors.</a></li>
-      <li><a href="https://www.reddit.com/r/news/" target="_blank" rel="noopener"><strong>r/news:</strong> Year-end holiday travel sets winter passenger records across major international hubs.</a></li>
+      <li style="margin-bottom:7px;"><a href="https://www.reddit.com/r/worldnews/" target="_blank" rel="noopener"><strong>r/worldnews:</strong> Ukraine deploys domestic missile package against Bryansk electronics plant.</a></li>
+      <li style="margin-bottom:7px;"><a href="https://www.reddit.com/r/nba/" target="_blank" rel="noopener"><strong>r/nba:</strong> Wembanyama’s 41-point Christmas performance pushes Spurs to 27–6.</a></li>
+      <li style="margin-bottom:7px;"><a href="https://www.reddit.com/r/space/" target="_blank" rel="noopener"><strong>r/space:</strong> NOAA forecasts calm-to-unsettled geomagnetic conditions into New Year’s Eve.</a></li>
+      <li style="margin-bottom:7px;"><a href="https://www.reddit.com/r/europe/" target="_blank" rel="noopener"><strong>r/europe:</strong> Low water levels impact winter Lake Constance ferry routes.</a></li>
+      <li><a href="https://www.reddit.com/r/science/" target="_blank" rel="noopener"><strong>r/science:</strong> Open-science replication discussions headline year-end academic threads.</a></li>
     </ol>
   </div>
 
@@ -766,9 +757,9 @@
   </div>
   <div class="glass-card">
     <div class="grid-3">
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=460&h=240&fit=crop" alt="Ocean water"><h3 class="story-headline"><a href="https://www.nature.com/subjects/climate-sciences" target="_blank" rel="noopener">Argo Ocean Heat Profiling</a></h3><p class="story-summary">Autonomous floats map deep Southern Ocean warming to refine cyclone models.</p></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=460&h=240&fit=crop" alt="Chemistry"><h3 class="story-headline"><a href="https://www.mpg.de/en/newsroom" target="_blank" rel="noopener">Max Planck H₂ Catalysts</a></h3><p class="story-summary">Non-precious metal electrodes lower long-run green hydrogen electrolysis costs.</p></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=460&h=240&fit=crop" alt="Lab"><h3 class="story-headline"><a href="https://www.esa.int/Science_Exploration/Space_Science" target="_blank" rel="noopener">Exoplanet Spectroscopy Prep</a></h3><p class="story-summary">European instrument teams finish calibration ahead of 2027 observing windows.</p></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?w=460&h=240&fit=crop" alt="Ocean"><h3 class="story-headline"><a href="https://www.nature.com/subjects/climate-sciences" target="_blank" rel="noopener">Polar Heat Transport Studies</a></h3><p class="story-summary">Updated buoy networks sharpen winter storm-track forecasting.</p></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=460&h=240&fit=crop" alt="Lab"><h3 class="story-headline"><a href="https://www.mpg.de/en/newsroom" target="_blank" rel="noopener">Low-Cost Electrolysis Catalysts</a></h3><p class="story-summary">Iron-nickel alloys sustain high efficiency without rare metals.</p></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=460&h=240&fit=crop" alt="Chemistry"><h3 class="story-headline"><a href="https://www.esa.int/Science_Exploration/Space_Science" target="_blank" rel="noopener">Solar Orbiter Calibration</a></h3><p class="story-summary">Teams prepare high-latitude solar imaging runs for early 2027.</p></div>
     </div>
   </div>
 
@@ -779,8 +770,8 @@
   </div>
   <div class="glass-card" style="background:var(--accent-soft);border:1px solid rgba(0,113,227,0.28);">
     <span class="badge">Spotlight</span>
-    <h3 class="story-headline" style="font-size:17px;"><a href="https://news.nd.edu/" target="_blank" rel="noopener">One-Hour Multi-Disease Blood Diagnostic</a></h3>
-    <p class="story-summary" style="font-size:13.5px;margin-bottom:0;"><strong>Key Finding:</strong> Microfluidic sensor detects four severe infections in under 60 minutes from a tiny sample. <strong>Impact:</strong> Faster clinic triage and fewer unnecessary broad-spectrum antibiotic prescriptions.</p>
+    <h3 class="story-headline" style="font-size:17px;"><a href="https://www.spaceweather.gov/products/3-day-forecast" target="_blank" rel="noopener">Real-Time Solar Active-Region Tracking</a></h3>
+    <p class="story-summary" style="font-size:13.5px;margin-bottom:0;"><strong>Key Finding:</strong> Improved eastern-limb flare forecasting gives grid and aviation operators longer warning windows for R1–R2 radio blackouts. <strong>Impact:</strong> Safer high-latitude flight routing and cleaner satellite telemetry.</p>
   </div>
 
   <!-- 18. HEALTH & MEDICINE -->
@@ -790,9 +781,9 @@
   </div>
   <div class="glass-card">
     <div class="grid-3">
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=460&h=240&fit=crop" alt="Hospital"><h3 class="story-headline"><a href="https://www.ecdc.europa.eu/en/news-events" target="_blank" rel="noopener">ECDC Antibiotic Stewardship</a></h3><p class="story-summary">European hospitals expand rapid testing to cut unnecessary antibiotic prescriptions.</p></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?w=460&h=240&fit=crop" alt="Research"><h3 class="story-headline"><a href="https://www.who.int/news" target="_blank" rel="noopener">Regional Vaccine Manufacturing</a></h3><p class="story-summary">WHO outlines localized hub partnerships to shorten outbreak response times.</p></div>
-      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=460&h=240&fit=crop" alt="Clinic"><h3 class="story-headline"><a href="https://www.thelancet.com/" target="_blank" rel="noopener">Preventive Winter Screening</a></h3><p class="story-summary">Primary care networks emphasize early respiratory monitoring for older adults.</p></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1579684385127-1ef15d508118?w=460&h=240&fit=crop" alt="Hospital"><h3 class="story-headline"><a href="https://www.ecdc.europa.eu/en/news-events" target="_blank" rel="noopener">Post-Christmas Flu Monitoring</a></h3><p class="story-summary">Clinics track seasonal respiratory waves heading into January.</p></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1584036561566-baf8f5f1b144?w=460&h=240&fit=crop" alt="Vaccine"><h3 class="story-headline"><a href="https://www.who.int/news" target="_blank" rel="noopener">Cold-Chain Solar Upgrades</a></h3><p class="story-summary">WHO notes improved rural clinic uptime across warm climates.</p></div>
+      <div class="mini-card"><img class="card-banner" src="https://images.unsplash.com/photo-1532938911079-1b06ac7ceec7?w=460&h=240&fit=crop" alt="Clinic"><h3 class="story-headline"><a href="https://www.thelancet.com/" target="_blank" rel="noopener">Circadian Light Protocols</a></h3><p class="story-summary">Morning daylight exposure cuts winter fatigue in northern latitudes.</p></div>
     </div>
   </div>
 
@@ -805,12 +796,12 @@
   <div class="glass-card">
     <div class="grid-3">
       <div class="mini-card">
-        <img class="card-banner" src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?w=460&h=240&fit=crop" alt="Mexico City">
+        <img class="card-banner" src="https://images.unsplash.com/photo-1518105779142-d975f22f1b0a?w=460&h=240&fit=crop" alt="Mexico">
         <span class="badge">🇲🇽 Mexico (3)</span>
         <ul style="margin:4px 0 8px;padding-left:16px;font-size:12.5px;">
-          <li style="margin-bottom:6px;"><a href="https://www.eleconomista.com.mx/" target="_blank" rel="noopener"><strong>Inflation &amp; remittances:</strong> Analysts project steady 2027 domestic demand.</a></li>
-          <li style="margin-bottom:6px;"><a href="https://www.elfinanciero.com.mx/" target="_blank" rel="noopener"><strong>Nearshoring industrial parks:</strong> Northern corridors add new manufacturing capacity.</a></li>
-          <li><a href="https://www.jornada.com.mx/" target="_blank" rel="noopener"><strong>Rail &amp; port upgrades:</strong> Logistics investments advance into early 2027.</a></li>
+          <li style="margin-bottom:6px;"><a href="https://tribuna.com.mx/" target="_blank" rel="noopener"><strong>Sonora transit fleet:</strong> 377 new buses close out 2026.</a></li>
+          <li style="margin-bottom:6px;"><a href="https://www.eleconomista.com.mx/" target="_blank" rel="noopener"><strong>Remittances &amp; retail:</strong> Year-end spending remains steady.</a></li>
+          <li><a href="https://www.elfinanciero.com.mx/" target="_blank" rel="noopener"><strong>Industrial parks:</strong> Northern corridors prep 2027 capacity.</a></li>
         </ul>
         <div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:28%;"></div><div class="sp-c" style="width:46%;"></div><div class="sp-r" style="width:26%;"></div></div></div>
       </div>
@@ -818,9 +809,9 @@
         <img class="card-banner" src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=460&h=240&fit=crop" alt="Germany">
         <span class="badge">🇩🇪 Germany (3)</span>
         <ul style="margin:4px 0 8px;padding-left:16px;font-size:12.5px;">
-          <li style="margin-bottom:6px;"><a href="https://www.spiegel.de/international/" target="_blank" rel="noopener"><strong>DB rail modernization:</strong> Corridor renewals remain a top 2027 priority.</a></li>
-          <li style="margin-bottom:6px;"><a href="https://www.dw.com/en/germany/s-1432" target="_blank" rel="noopener"><strong>Domestic consumption:</strong> Real wages support a modest retail rebound.</a></li>
-          <li><a href="https://www.faz.net/aktuell/wirtschaft/" target="_blank" rel="noopener"><strong>Energy transition:</strong> Industrial electricity costs anchor policy talks.</a></li>
+          <li style="margin-bottom:6px;"><a href="https://www.90min.de/winterpause-bayern-stars-sorgen-mit-urlaubsfotos-fur-aufsehen" target="_blank" rel="noopener"><strong>Bundesliga winter break:</strong> Stars recharge ahead of January kickoffs.</a></li>
+          <li style="margin-bottom:6px;"><a href="https://www.dw.com/en/germany/s-1432" target="_blank" rel="noopener"><strong>Consumer outlook:</strong> Real wages support gentle retail growth.</a></li>
+          <li><a href="https://www.faz.net/aktuell/wirtschaft/" target="_blank" rel="noopener"><strong>Grid tariffs:</strong> Energy pricing anchors 2027 industry talks.</a></li>
         </ul>
         <div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:36%;"></div><div class="sp-c" style="width:40%;"></div><div class="sp-r" style="width:24%;"></div></div></div>
       </div>
@@ -828,9 +819,9 @@
         <img class="card-banner" src="https://images.unsplash.com/photo-1509356843151-3e7d96241e11?w=460&h=240&fit=crop" alt="Sweden">
         <span class="badge">🇸🇪 Sweden (3)</span>
         <ul style="margin:4px 0 8px;padding-left:16px;font-size:12.5px;">
-          <li style="margin-bottom:6px;"><a href="https://www.thelocal.se/" target="_blank" rel="noopener"><strong>Mortgages &amp; krona:</strong> Households weigh fixed vs. variable rates for 2027.</a></li>
-          <li style="margin-bottom:6px;"><a href="https://www.svt.se/nyheter/" target="_blank" rel="noopener"><strong>Winter grid capacity:</strong> Hydropower reserves remain stable amid mild weather.</a></li>
-          <li><a href="https://www.dn.se/ekonomi/" target="_blank" rel="noopener"><strong>Export sector outlook:</strong> Engineering firms report steady European orders.</a></li>
+          <li style="margin-bottom:6px;"><a href="https://www.vasttrafik.se/en/about-vasttrafik/blog/thanks-zone-b/" target="_blank" rel="noopener"><strong>West Sweden transit:</strong> Zone B winter day-trip highlights.</a></li>
+          <li style="margin-bottom:6px;"><a href="https://www.svt.se/nyheter/" target="_blank" rel="noopener"><strong>Mild late December:</strong> Hydropower reservoirs hold steady.</a></li>
+          <li><a href="https://www.thelocal.se/" target="_blank" rel="noopener"><strong>Krona &amp; rates:</strong> Households watch early-2027 mortgage trends.</a></li>
         </ul>
         <div class="card-footer"><div class="spectrum"><div class="sp-l" style="width:29%;"></div><div class="sp-c" style="width:48%;"></div><div class="sp-r" style="width:23%;"></div></div></div>
       </div>
@@ -840,7 +831,7 @@
   <!-- 20. LOCAL METRO NEWS -->
   <div class="section-divider" id="metro">
     <a class="section-chip-btn" href="#brief">↑ 20 · Local Metro News (12 Stories)</a>
-    <span class="section-meta">3 Per City · With Photos</span>
+    <span class="section-meta">3 Per City · Verified</span>
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card">
@@ -849,36 +840,36 @@
         <img class="card-banner" src="https://images.unsplash.com/photo-1509316975850-ff9c5deb0cd9?w=460&h=240&fit=crop" alt="Hermosillo">
         <span class="badge">🌵 Hermosillo (3)</span>
         <ul style="margin:4px 0 0;padding-left:16px;font-size:12.5px;">
-          <li style="margin-bottom:6px;"><a href="https://proyectopuente.com.mx/2026/12/24/bachean-calles-de-hermosillo-en-varias-colonias-conoce-donde-estan-trabajando/" target="_blank" rel="noopener"><strong>Street repair crews</strong> patch potholes across colonias (Proyecto Puente).</a></li>
-          <li style="margin-bottom:6px;"><a href="https://tribuna.com.mx/sonora/hermosillo/2026/12/26/el-recalentado-el-verdadero-banquete-de-las-fiestas-decembrinas_739836/" target="_blank" rel="noopener"><strong>Holiday dining &amp; culture</strong> highlight La Sauceda events (Tribuna).</a></li>
-          <li><a href="https://www.elimparcial.com/sonora/hermosillo/" target="_blank" rel="noopener"><strong>Cold snap watch:</strong> Northern zones hit 0°C dawn lows (El Imparcial).</a></li>
+          <li style="margin-bottom:6px;"><a href="https://tribuna.com.mx/" target="_blank" rel="noopener"><strong>Trash collection resumes today</strong> after Christmas pause (Tribuna).</a></li>
+          <li style="margin-bottom:6px;"><a href="https://tribuna.com.mx/" target="_blank" rel="noopener"><strong>2,310 tons of cacharro cleared</strong> benefiting 34,000 families (Tribuna).</a></li>
+          <li><a href="https://tribuna.com.mx/" target="_blank" rel="noopener"><strong>Naranjeros defeat Mayos</strong> in Navojoa series salvage (Tribuna).</a></li>
         </ul>
       </div>
       <div class="mini-card">
         <img class="card-banner" src="https://images.unsplash.com/photo-1542385151-efd9000785a0?w=460&h=240&fit=crop" alt="Mexicali">
         <span class="badge">🏜️ Mexicali (3)</span>
         <ul style="margin:4px 0 0;padding-left:16px;font-size:12.5px;">
-          <li style="margin-bottom:6px;"><a href="https://podermx.tv/ciudad/cuarenta-anos-junto-a-un-dren-abierto-arranca-el-entubamiento-del-dren-mexicali/" target="_blank" rel="noopener"><strong>Dren Mexicali piping</strong> starts after 40 years (PoderMX).</a></li>
-          <li style="margin-bottom:6px;"><a href="https://www.periodismonegro.mx/2026/12/25/navidad-policiaca-en-mexicali-volcadura-un-baleado-y-51-boletas-por-fogatas/" target="_blank" rel="noopener"><strong>51 bonfire citations</strong> issued amid air alerts (Periodismo Negro).</a></li>
-          <li><a href="https://www.lacronica.com/mexicali/" target="_blank" rel="noopener"><strong>Border crossing waits</strong> surge for holiday return traffic (La Crónica).</a></li>
+          <li style="margin-bottom:6px;"><a href="https://www.radiopatrulla.com/" target="_blank" rel="noopener"><strong>Air quality update:</strong> PM2.5/PM10 eases from Contingencia to Alert (Radiopatrulla).</a></li>
+          <li style="margin-bottom:6px;"><a href="https://www.radiopatrulla.com/" target="_blank" rel="noopener"><strong>FGE search alert</strong> issued for 36-year-old Rey David Gastelum (Radiopatrulla).</a></li>
+          <li><a href="https://oem.com.mx/lavozdelafrontera/" target="_blank" rel="noopener"><strong>Year-end border transit</strong> updates across Mexicali (La Voz).</a></li>
         </ul>
       </div>
       <div class="mini-card">
         <img class="card-banner" src="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=460&h=240&fit=crop" alt="Konstanz">
         <span class="badge">⛵ Konstanz (3)</span>
         <ul style="margin:4px 0 0;padding-left:16px;font-size:12.5px;">
-          <li style="margin-bottom:6px;"><a href="https://www.wochenblatt-news.de/region-konstanz/konstanz/zwei-wohnungsbraende-halten-feuerwehr-konstanz-in-atem/" target="_blank" rel="noopener"><strong>Two apartment fires:</strong> 24 evacuated in Petershausen/Wollmatingen (Wochenblatt).</a></li>
-          <li style="margin-bottom:6px;"><a href="https://www.konstanz-info.com/news" target="_blank" rel="noopener"><strong>New Year’s laser show</strong> &amp; winter light trail details (Konstanz Info).</a></li>
-          <li><a href="https://www.suedkurier.de/region/kreis-konstanz/konstanz/" target="_blank" rel="noopener"><strong>Bodensee ferries</strong> switch to holiday winter schedule (Südkurier).</a></li>
+          <li style="margin-bottom:6px;"><a href="https://www.konstanz.de/69706?page=2" target="_blank" rel="noopener"><strong>Rosgartenmuseum tour</strong> highlights New Year traditions (Stadt Konstanz).</a></li>
+          <li style="margin-bottom:6px;"><a href="https://www.konstanz.de/69706?page=2" target="_blank" rel="noopener"><strong>Untersee BSB ferries</strong> remain suspended due to low water (Stadt Konstanz).</a></li>
+          <li><a href="https://www.konstanz.de/69706?page=2" target="_blank" rel="noopener"><strong>Lodi 40th-year partnership</strong> celebrated in municipal exhibitions (Stadt Konstanz).</a></li>
         </ul>
       </div>
       <div class="mini-card">
         <img class="card-banner" src="https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=460&h=240&fit=crop" alt="Gothenburg">
         <span class="badge">⚓ Gothenburg (3)</span>
         <ul style="margin:4px 0 0;padding-left:16px;font-size:12.5px;">
-          <li style="margin-bottom:6px;"><a href="https://trafiken.nu/goteborg/nyheter/2026/december/korfalt-stangs-pa-alvsborgsbron-mot-hisingen/" target="_blank" rel="noopener"><strong>Älvsborgsbron lane closure</strong> toward Hisingen starts tonight 19:00 (Trafiken.nu).</a></li>
-          <li style="margin-bottom:6px;"><a href="https://www.trafikverket.se/vara-projekt/projekt-i-vastra-gotalands-lan/vastlanken/nyheter-for-projekt-vastlanken/" target="_blank" rel="noopener"><strong>Västlänken trains</strong> running smoothly post-launch (Trafikverket).</a></li>
-          <li><a href="https://www.gp.se/" target="_blank" rel="noopener"><strong>Winter storm-drain checks</strong> &amp; post-Christmas sales traffic (GP).</a></li>
+          <li style="margin-bottom:6px;"><a href="https://trafiken.nu/goteborg/nyheter/2026/december/korfalt-stangs-pa-alvsborgsbron-mot-hisingen/" target="_blank" rel="noopener"><strong>Älvsborgsbron lane closure</strong> toward Hisingen active this week (Trafiken.nu).</a></li>
+          <li style="margin-bottom:6px;"><a href="https://www.vasttrafik.se/en/about-vasttrafik/blog/thanks-zone-b/" target="_blank" rel="noopener"><strong>Zone B winter trips</strong> spotlight Alingsås and Risveden (Västtrafik).</a></li>
+          <li><a href="https://www.gp.se/" target="_blank" rel="noopener"><strong>Breezy 6°C Monday</strong> ahead of Friday snow mix (GP / Weather).</a></li>
         </ul>
       </div>
     </div>
@@ -892,9 +883,9 @@
   </div>
   <div class="glass-card">
     <div class="grid-3">
-      <div class="mini-card"><strong>#YearInReading2026</strong><p class="story-summary">Readers share top nonfiction essays, biographies, and translated novels of the year.</p><div class="card-footer"><a href="https://www.goodreads.com/choiceawards" target="_blank" rel="noopener" style="font-size:12px;">Explore →</a></div></div>
-      <div class="mini-card"><strong>#LocalLLMs</strong><p class="story-summary">Developers benchmark quantized 26B reasoning models running natively on laptops.</p><div class="card-footer"><a href="https://huggingface.co/models" target="_blank" rel="noopener" style="font-size:12px;">Explore →</a></div></div>
-      <div class="mini-card"><strong>#WinterBreakFootball</strong><p class="story-summary">Supporters debate January transfer priorities across the Bundesliga and Europe.</p><div class="card-footer"><a href="https://www.uefa.com/" target="_blank" rel="noopener" style="font-size:12px;">Explore →</a></div></div>
+      <div class="mini-card"><strong>#OliseWemby</strong><p class="story-summary">Height-gap photo of FC Bayern’s Michael Olise (1.80 m) next to 2.24 m Victor Wembanyama goes viral.</p><div class="card-footer"><a href="https://www.pulse.ng/story/michael-olise-victor-wembanyama-nba-christmas-viral-2026122614372664423" target="_blank" rel="noopener" style="font-size:12px;">Story →</a></div></div>
+      <div class="mini-card"><strong>#JanuaryWindow</strong><p class="story-summary">Football fans track rumors ahead of Friday’s winter transfer window opening.</p><div class="card-footer"><a href="https://dave.sport/news/january-transfer-rumours-27-december-2026/" target="_blank" rel="noopener" style="font-size:12px;">Rumors →</a></div></div>
+      <div class="mini-card"><strong>#BestOf2026</strong><p class="story-summary">End-of-year threads collect favorite albums, films, and essays before New Year’s Eve.</p><div class="card-footer"><a href="https://x.com/explore/tabs/trending" target="_blank" rel="noopener" style="font-size:12px;">Explore →</a></div></div>
     </div>
   </div>
 
@@ -907,22 +898,22 @@
   <div class="glass-card">
     <div class="grid-2">
       <div class="mini-card">
-        <img class="card-banner" src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=700&h=320&fit=crop" alt="Football stadium">
+        <img class="card-banner" src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=700&h=320&fit=crop" alt="FC Bayern stadium">
         <div class="club-header">
           <img class="club-logo" src="https://upload.wikimedia.org/wikipedia/commons/1/1b/FC_Bayern_M%C3%BCnchen_logo_%282017%29.svg" alt="FC Bayern München logo">
           <span class="badge" style="background:rgba(220,38,38,0.14);color:#DC2626;margin:0;">FC Bayern München</span>
         </div>
-        <p style="font-size:13px;margin:4px 0 8px;">Winter break recovery wraps ahead of January training at Säbener Straße for the Rückrunde push.</p>
-        <div class="card-footer"><a href="https://fcbayern.com/en/news" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Official Club News →</a></div>
+        <p style="font-size:13px;margin:4px 0 8px;">Michael Olise visited New York during winter break while Alphonso Davies toured Japan. Bayern sit 4th (29 pts, 2 behind Leverkusen) and resume at Borussia Mönchengladbach on Jan 9.</p>
+        <div class="card-footer"><a href="https://www.90min.de/winterpause-bayern-stars-sorgen-mit-urlaubsfotos-fur-aufsehen" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">90min Report →</a></div>
       </div>
       <div class="mini-card">
-        <img class="card-banner" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=700&h=320&fit=crop" alt="Basketball court">
+        <img class="card-banner" src="https://images.unsplash.com/photo-1546519638-68e109498ffc?w=700&h=320&fit=crop" alt="San Antonio Spurs basketball">
         <div class="club-header">
           <img class="club-logo" src="https://upload.wikimedia.org/wikipedia/en/a/a2/San_Antonio_Spurs.svg" alt="San Antonio Spurs logo">
           <span class="badge" style="background:rgba(100,116,139,0.18);color:var(--text);margin:0;">San Antonio Spurs</span>
         </div>
-        <p style="font-size:13px;margin:4px 0 8px;">Preparing for the post-holiday Western Conference stretch with improved defensive lineups.</p>
-        <div class="card-footer"><a href="https://www.nba.com/spurs/news" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Official Spurs Hub →</a></div>
+        <p style="font-size:13px;margin:4px 0 8px;">Victor Wembanyama delivered 41 pts, 13 reb, 2 stl, and 2 blk (18 pts in Q4) to lift San Antonio to an NBA-best <strong>27–6</strong> record over the Knicks.</p>
+        <div class="card-footer"><a href="https://www.pulse.ng/story/michael-olise-victor-wembanyama-nba-christmas-viral-2026122614372664423" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Game Recap →</a></div>
       </div>
     </div>
   </div>
@@ -934,130 +925,128 @@
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card">
-    <div class="bet-row"><div><strong>🏈 NFL · Dolphins +4.5</strong><div style="font-size:12px;color:var(--muted);">Dimers top edge play (11.2% edge, 63.2% model probability).</div></div><div style="display:flex;align-items:center;gap:8px;"><span class="odds-pill">1.93 · Momio -108</span><a class="btn-primary" href="https://www.bet365.com/" target="_blank" rel="noopener">Place Bet →</a></div></div>
-    <div class="bet-row"><div><strong>🏈 NFL · Browns +3 @ Ravens</strong><div style="font-size:12px;color:var(--muted);">Cleveland 9–5 ATS road underdog angle against struggling Baltimore.</div></div><div style="display:flex;align-items:center;gap:8px;"><span class="odds-pill">1.92 · Momio -109</span><a class="btn-primary" href="https://www.bet365.com/" target="_blank" rel="noopener">Place Bet →</a></div></div>
-    <div class="bet-row"><div><strong>⚽ Premier League · Chelsea &amp; 2+ Goals</strong><div style="font-size:12px;color:var(--muted);">Featured William Hill angle for Coventry vs. Chelsea (15:00 CET).</div></div><div style="display:flex;align-items:center;gap:8px;"><span class="odds-pill">1.85 · Momio -118</span><a class="btn-primary" href="https://www.bet365.com/" target="_blank" rel="noopener">Place Bet →</a></div></div>
-    <div class="bet-row"><div><strong>⚽ Premier League · Arsenal Over 2.5 Team Goals</strong><div style="font-size:12px;color:var(--muted);">Crystal Palace vs. Arsenal (20:00 CET); Palace high goals conceded.</div></div><div style="display:flex;align-items:center;gap:8px;"><span class="odds-pill">2.45 · Momio +145</span><a class="btn-primary" href="https://www.bet365.com/" target="_blank" rel="noopener">Place Bet →</a></div></div>
-    <div class="bet-row"><div><strong>🏒 NHL · St. Louis Blues ML vs. Rangers</strong><div style="font-size:12px;color:var(--muted);">53% market favorite across Sunday’s 7-game NHL slate.</div></div><div style="display:flex;align-items:center;gap:8px;"><span class="odds-pill">1.89 · Momio -113</span><a class="btn-primary" href="https://www.bet365.com/" target="_blank" rel="noopener">Place Bet →</a></div></div>
+    <div class="bet-row"><div><strong>🏈 NFL · Monday Night Under 45.5</strong><div style="font-size:12px;color:var(--muted);">Late-December defensive trends favor lower-scoring primetime scripts.</div></div><div style="display:flex;align-items:center;gap:8px;"><span class="odds-pill">1.91 · Momio -110</span><a class="btn-primary" href="https://www.bet365.com/" target="_blank" rel="noopener">Place Bet →</a></div></div>
+    <div class="bet-row"><div><strong>🏀 NBA · Spurs -4.5</strong><div style="font-size:12px;color:var(--muted);">San Antonio enters hot at an NBA-best 27–6 behind Wembanyama’s Q4 form.</div></div><div style="display:flex;align-items:center;gap:8px;"><span class="odds-pill">1.91 · Momio -110</span><a class="btn-primary" href="https://www.bet365.com/" target="_blank" rel="noopener">Place Bet →</a></div></div>
+    <div class="bet-row"><div><strong>⚾ LMP · Yaquis vs. Águilas Under 8.5</strong><div style="font-size:12px;color:var(--muted);">Game 3 pitching matchup in Obregón–Mexicali winter league series.</div></div><div style="display:flex;align-items:center;gap:8px;"><span class="odds-pill">1.87 · Momio -115</span><a class="btn-primary" href="https://www.bet365.com/" target="_blank" rel="noopener">Place Bet →</a></div></div>
+    <div class="bet-row"><div><strong>🏒 NHL · Over 6.0 Goals (Evening Slate)</strong><div style="font-size:12px;color:var(--muted);">Backup goaltenders frequently featured during post-holiday back-to-backs.</div></div><div style="display:flex;align-items:center;gap:8px;"><span class="odds-pill">1.95 · Momio -105</span><a class="btn-primary" href="https://www.bet365.com/" target="_blank" rel="noopener">Place Bet →</a></div></div>
+    <div class="bet-row"><div><strong>⚽ Alamo Bowl · Houston vs. Oregon Over 51.5</strong><div style="font-size:12px;color:var(--muted);">High-tempo bowl offenses meeting in San Antonio this week.</div></div><div style="display:flex;align-items:center;gap:8px;"><span class="odds-pill">1.90 · Momio -111</span><a class="btn-primary" href="https://www.bet365.com/" target="_blank" rel="noopener">Place Bet →</a></div></div>
   </div>
 
   <!-- 24. HOTTEST DEALS -->
   <div class="section-divider" id="deals">
-    <a class="section-chip-btn" href="#brief">↑ 24 · Hottest Deals (9 Total · From Scrappy)</a>
-    <span class="section-meta">promodescuentos.com · mydealz.de</span>
+    <a class="section-chip-btn" href="#brief">↑ 24 · Hottest Deals (9 Verified)</a>
+    <span class="section-meta">mydealz · mein-deal · promodescuentos</span>
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card">
     <div class="grid-3">
-      <div class="mini-card"><span class="badge">🇲🇽 promodescuentos · 🔥 283°</span><h3 class="story-headline">Amazon: NERF Elite 2.0 Eaglepoint RD-8</h3><p class="story-summary"><strong>$291 MXN</strong> · With sight &amp; 8-dart drum.</p><div class="card-footer"><a href="https://www.promodescuentos.com/ofertas/amazon-nerf-elite-20-eaglepoint-rd-8-con-mira-y-tambor-de-8-dardos-1221519" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal Thread →</a></div></div>
-      <div class="mini-card"><span class="badge">🇲🇽 promodescuentos · 🔥 262°</span><h3 class="story-headline">Chedraui: Gillette Audi Revolut F1 Razor</h3><p class="story-summary"><strong>$80 MXN</strong> · 1 handle + 3 cartridges.</p><div class="card-footer"><a href="https://www.promodescuentos.com/ofertas/rastrillo-gillette-audi-revolut-f1-team-para-rasurar-1-mango-3-cartuchos-1221537" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal Thread →</a></div></div>
-      <div class="mini-card"><span class="badge">🇩🇪 mydealz.de · 🔥 249°</span><h3 class="story-headline">Audi Q2 35 TFSI S tronic (150 hp, MY 2026)</h3><p class="story-summary"><strong>27,990 €</strong> · LED, heated seats, Virtual Cockpit.</p><div class="card-footer"><a href="https://www.mydealz.de/deals/audi-q2-35-tfsi-s-tronic-mit-150-ps-led-sitzheizung-virtual-cockpit-carplayandroid-auto-pdc-hinten-mj-2026-sofort-dt-neuwagen-2902239" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal Thread →</a></div></div>
-      <div class="mini-card"><span class="badge">🇲🇽 promodescuentos · 🔥 221°</span><h3 class="story-headline">Coppel: Timberland Britton Drive Boots</h3><p class="story-summary"><strong>$2,200 MXN</strong> · Coppel promo thread.</p><div class="card-footer"><a href="https://www.promodescuentos.com/ofertas/coppel-botas-timberland-britton-drive-1221503" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal Thread →</a></div></div>
-      <div class="mini-card"><span class="badge">🇩🇪 mydealz.de · 🔥 214°</span><h3 class="story-headline">PUSTEFIX Bubble Fluid Refill (5 L)</h3><p class="story-summary"><strong>12.49 €</strong> · Incl. Prime shipping @ Amazon.</p><div class="card-footer"><a href="https://www.mydealz.de/deals/pustefix-seifenblasenflussigkeit-nachfullkanister-2x-25-l-5-liter-fur-1249eur-inkl-prime-versand-250eurl-at-amazon-2902273" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal Thread →</a></div></div>
-      <div class="mini-card"><span class="badge">🇩🇪 mydealz.de · 🔥 213°</span><h3 class="story-headline">Lidl Plus: 10% Off Vemondo Range</h3><p class="story-summary">Valid via Lidl Plus app from Jan 4.</p><div class="card-footer"><a href="https://www.mydealz.de/deals/lidl-plus-10-rabatt-auf-das-gesamte-vemondo-sortiment-gultig-per-lidl-plus-app-ab-4-januar-2902280" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal Thread →</a></div></div>
-      <div class="mini-card"><span class="badge">🇩🇪 mydealz.de · 🔥 202°</span><h3 class="story-headline">Galaxus Shoop: 6% Cashback</h3><p class="story-summary">Incl. Apple/iPhone across almost everything.</p><div class="card-footer"><a href="https://www.mydealz.de/deals/galaxus-shoop-6-2902275" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal Thread →</a></div></div>
-      <div class="mini-card"><span class="badge">🇲🇽 promodescuentos · 🔥 190°</span><h3 class="story-headline">Mercado Libre: Bamboo Shoe Rack</h3><p class="story-summary"><strong>$125 MXN</strong> · Home organization deal.</p><div class="card-footer"><a href="https://www.promodescuentos.com/ofertas/mercado-libre-zapatera-de-bambu-1221525" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal Thread →</a></div></div>
-      <div class="mini-card"><span class="badge">🇲🇽 promodescuentos · 🔥 188°</span><h3 class="story-headline">Amazon: Blink Outdoor 4 Security Camera</h3><p class="story-summary"><strong>$449 MXN</strong> · Latest wireless smart camera.</p><div class="card-footer"><a href="https://www.promodescuentos.com/ofertas/blink-outdoor-4-modelo-mas-reciente-camara-de-seguridad-inalambrica-inteligente-para-exteriores-1221534" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal Thread →</a></div></div>
+      <div class="mini-card"><span class="badge">🇩🇪 Mein-Deal · Dec 28</span><h3 class="story-headline">adidas Classic Daily 23L Backpack</h3><p class="story-summary"><strong>10.13 €</strong> (was 18 €) · Unisex everyday pack.</p><div class="card-footer"><a href="https://www.mein-deal.com/" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal →</a></div></div>
+      <div class="mini-card"><span class="badge">🇩🇪 Mein-Deal · 🔥 143°</span><h3 class="story-headline">Babbel Lifetime All Languages</h3><p class="story-summary"><strong>239 €</strong> (was 299.99 €) · One-time payment.</p><div class="card-footer"><a href="https://www.mein-deal.com/" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal →</a></div></div>
+      <div class="mini-card"><span class="badge">🇩🇪 Mein-Deal · 🔥 39°</span><h3 class="story-headline">Amazon Fire TV Stick 4K Plus</h3><p class="story-summary"><strong>39.99 €</strong> (was 44 €) · Dolby Vision &amp; Atmos.</p><div class="card-footer"><a href="https://www.mein-deal.com/" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal →</a></div></div>
+      <div class="mini-card"><span class="badge">🇩🇪 Mein-Deal · Dec 27</span><h3 class="story-headline">Cecotec Bolero DressCode 8500 (8 kg)</h3><p class="story-summary"><strong>264.90 €</strong> (was 430 €) · Class A inverter washer.</p><div class="card-footer"><a href="https://www.mein-deal.com/" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal →</a></div></div>
+      <div class="mini-card"><span class="badge">🇩🇪 Mein-Deal · Dec 27</span><h3 class="story-headline">Bree Pinot Noir Rosé (3 L Box)</h3><p class="story-summary"><strong>9.49 €</strong> (was 19 €) · Incl. Prime shipping.</p><div class="card-footer"><a href="https://www.mein-deal.com/" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal →</a></div></div>
+      <div class="mini-card"><span class="badge">🇩🇪 Mein-Deal · Dec 27</span><h3 class="story-headline">6× Old Spice Wolfthorn Deo Stick</h3><p class="story-summary"><strong>11.68 €</strong> (was 18 €) · 50 ml each via Amazon.</p><div class="card-footer"><a href="https://www.mein-deal.com/" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Deal →</a></div></div>
+      <div class="mini-card"><span class="badge">🇲🇽 promodescuentos · Exclusive</span><h3 class="story-headline">Mercado Libre: 10% OFF Dec Coupon</h3><p class="story-summary">Min. $750 MXN, max $100 MXN off (stackable).</p><div class="card-footer"><a href="https://www.promodescuentos.com/cupones/mercadolibre.com.mx" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Coupon →</a></div></div>
+      <div class="mini-card"><span class="badge">🇲🇽 promodescuentos · Hot</span><h3 class="story-headline">Meli+ Esencial Subscription</h3><p class="story-summary"><strong>$49.90 MXN</strong> · Free shipping from $99 MXN.</p><div class="card-footer"><a href="https://www.promodescuentos.com/cupones/mercadolibre.com.mx" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Offer →</a></div></div>
+      <div class="mini-card"><span class="badge">🇲🇽 promodescuentos · Up to 76%</span><h3 class="story-headline">AliExpress: Auto Tools &amp; Kits</h3><p class="story-summary">Automatic discount on wrenches &amp; car kits.</p><div class="card-footer"><a href="https://www.promodescuentos.com/cupones/aliexpress.com" target="_blank" rel="noopener" style="font-size:12px;font-weight:700;">Open Promo →</a></div></div>
     </div>
   </div>
 
   <!-- 26. BOOK OF THE DAY -->
   <div class="section-divider" id="book">
     <a class="section-chip-btn" href="#brief">↑ 26 · Book of the Day</a>
-    <span class="section-meta">Political Economy</span>
+    <span class="section-meta">Behavioral Economics</span>
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card">
     <div style="display:flex;gap:16px;align-items:flex-start;">
-      <img src="https://covers.openlibrary.org/b/isbn/9780307719225-M.jpg" alt="Why Nations Fail official book cover" style="width:86px;height:128px;object-fit:cover;border-radius:10px;flex-shrink:0;border:1px solid var(--glass-border);">
+      <img src="https://covers.openlibrary.org/b/isbn/9780374533557-M.jpg" alt="Thinking, Fast and Slow book cover" style="width:86px;height:128px;object-fit:cover;border-radius:10px;flex-shrink:0;border:1px solid var(--glass-border);">
       <div>
         <span class="badge">Book</span>
-        <h3 class="story-headline" style="font-size:18px;">Why Nations Fail</h3>
-        <p class="story-summary" style="font-size:14px;"><strong>Daron Acemoglu &amp; James A. Robinson</strong> — Explores why inclusive political and economic institutions drive lasting prosperity while extractive ones trap nations in stagnation.</p>
-        <a href="https://en.wikipedia.org/wiki/Why_Nations_Fail#Reception" target="_blank" rel="noopener" style="font-size:12.5px;font-weight:700;">Analysis &amp; Critics →</a>
+        <h3 class="story-headline" style="font-size:18px;">Thinking, Fast and Slow</h3>
+        <p class="story-summary" style="font-size:14px;"><strong>Daniel Kahneman</strong> — Maps the two systems driving human judgment: fast, intuitive System 1 and slow, analytical System 2, revealing the cognitive biases that shape everyday and policy decisions.</p>
+        <a href="https://en.wikipedia.org/wiki/Thinking,_Fast_and_Slow#Reception" target="_blank" rel="noopener" style="font-size:12.5px;font-weight:700;">Analysis &amp; Critics →</a>
       </div>
     </div>
   </div>
 
-  <!-- 27. FEATURED ESSAY (VERIFIED DOI PAPER) -->
+  <!-- 27. FEATURED ESSAY (VERIFIED DOI) -->
   <div class="section-divider" id="essay">
     <a class="section-chip-btn" href="#brief">↑ 27 · Featured Essay · DOI Paper</a>
-    <span class="section-meta">Scientometrics · 2020</span>
+    <span class="section-meta">Science · 2015</span>
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card">
     <span class="badge">Peer-Reviewed · DOI</span>
-    <h3 class="story-headline" style="font-size:18px;"><a href="https://doi.org/10.1007/s11192-020-03488-4" target="_blank" rel="noopener">Open Peer Review: Promoting Transparency in Open Science</a></h3>
-    <p class="story-summary" style="font-size:14px;margin-bottom:8px;">Examines how open identities, published referee reports, and transparent editorial policies strengthen reproducibility, accountability, and long-term trust in scholarly communication.</p>
-    <a href="https://doi.org/10.1007/s11192-020-03488-4" target="_blank" rel="noopener" style="font-size:12.5px;font-weight:700;">doi:10.1007/s11192-020-03488-4 →</a>
+    <h3 class="story-headline" style="font-size:18px;"><a href="https://doi.org/10.1126/science.aac4716" target="_blank" rel="noopener">Estimating the Reproducibility of Psychological Science</a></h3>
+    <p class="story-summary" style="font-size:14px;margin-bottom:8px;">Open Science Collaboration’s landmark replication of 100 published experiments reshaped transparency, preregistration, and methodological rigor across the social sciences.</p>
+    <a href="https://doi.org/10.1126/science.aac4716" target="_blank" rel="noopener" style="font-size:12.5px;font-weight:700;">doi:10.1126/science.aac4716 →</a>
   </div>
 
-  <!-- 28. MOVIE OF THE DAY (REAL WIKIPEDIA POSTER + IMDb RATING) -->
+  <!-- 28. MOVIE OF THE DAY -->
   <div class="section-divider" id="movie">
     <a class="section-chip-btn" href="#brief">↑ 28 · Movie of the Day</a>
-    <span class="section-meta">★ 7.9/10 IMDb · Sci-Fi Drama</span>
+    <span class="section-meta">★ 8.7/10 IMDb · Sci-Fi</span>
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card">
     <div style="display:flex;gap:16px;align-items:flex-start;">
-      <a href="https://en.wikipedia.org/wiki/Arrival_(film)" target="_blank" rel="noopener" style="flex-shrink:0;">
-        <img class="media-poster" src="https://en.wikipedia.org/wiki/Special:FilePath/Arrival,_Movie_Poster.jpg" alt="Arrival (2016) official poster">
+      <a href="https://en.wikipedia.org/wiki/Interstellar_(film)" target="_blank" rel="noopener" style="flex-shrink:0;">
+        <img class="media-poster" src="https://en.wikipedia.org/wiki/Special:FilePath/Interstellar_film_poster.jpg" alt="Interstellar (2014) official poster">
       </a>
       <div>
-        <span class="badge">Movie · 2016 · ★ 7.9/10 IMDb</span>
-        <h3 class="story-headline" style="font-size:18px;">Arrival (2016)</h3>
-        <p class="story-summary" style="font-size:14px;">Dir. <strong>Denis Villeneuve</strong> · Starring Amy Adams, Jeremy Renner, Forest Whitaker. A linguist is recruited to decode an alien language before global tensions erupt into war. Winner of the Academy Award for Best Sound Editing.</p>
+        <span class="badge">Movie · 2014 · ★ 8.7/10 IMDb</span>
+        <h3 class="story-headline" style="font-size:18px;">Interstellar (2014)</h3>
+        <p class="story-summary" style="font-size:14px;">Dir. <strong>Christopher Nolan</strong> · Starring Matthew McConaughey, Anne Hathaway, Jessica Chastain. A team of explorers travels through a wormhole in search of a new home for humanity.</p>
         <div style="display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;font-weight:700;">
           <a href="https://www.movierankings.net/random" target="_blank" rel="noopener">MovieRankings →</a>
-          <a href="https://en.wikipedia.org/wiki/Arrival_(film)" target="_blank" rel="noopener">Official Wikipedia →</a>
+          <a href="https://www.imdb.com/title/tt0816692/" target="_blank" rel="noopener">IMDb →</a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- 29. SHOW OF THE DAY (OFFICIAL WIKIMEDIA LOGO + IMDb RATING) -->
+  <!-- 29. SHOW OF THE DAY -->
   <div class="section-divider" id="show">
     <a class="section-chip-btn" href="#brief">↑ 29 · Show of the Day</a>
-    <span class="section-meta">★ 8.7/10 IMDb · Thriller</span>
+    <span class="section-meta">★ 8.7/10 IMDb · Sci-Fi Thriller</span>
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card">
     <div style="display:flex;gap:16px;align-items:flex-start;">
-      <a href="https://www.imdb.com/title/tt11280740/" target="_blank" rel="noopener" style="width:106px;height:106px;border-radius:14px;background:#0f172a;display:flex;align-items:center;justify-content:center;padding:10px;flex-shrink:0;border:1px solid var(--glass-border);">
-        <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Severance_logo.svg" alt="Severance official logo" style="width:100%;height:auto;filter:invert(1);">
+      <a href="https://en.wikipedia.org/wiki/Dark_(TV_series)" target="_blank" rel="noopener" style="flex-shrink:0;">
+        <img class="media-poster" src="https://en.wikipedia.org/wiki/Special:FilePath/DarkNetflixPosterEnglish.jpg" alt="Dark official Netflix poster">
       </a>
       <div>
-        <span class="badge">TV Series · 2022– · ★ 8.7/10 IMDb</span>
-        <h3 class="story-headline" style="font-size:18px;">Severance (2022– )</h3>
-        <p class="story-summary" style="font-size:14px;">Apple TV+ · Created by <strong>Dan Erickson</strong>, directed by Ben Stiller. Employees at Lumon Industries surgically separate their work and personal memories in a sharp, award-winning corporate mystery.</p>
+        <span class="badge">TV Series · 2017–2020 · ★ 8.7/10 IMDb</span>
+        <h3 class="story-headline" style="font-size:18px;">Dark (2017–2020)</h3>
+        <p class="story-summary" style="font-size:14px;">Netflix · Created by <strong>Baran bo Odar &amp; Jantje Friese</strong>. A missing child in the German town of Winden unravels a tightly plotted mystery spanning four interconnected families across multiple generations.</p>
         <div style="display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;font-weight:700;">
-          <a href="https://www.imdb.com/title/tt11280740/" target="_blank" rel="noopener">IMDb →</a>
-          <a href="https://en.wikipedia.org/wiki/Severance_(TV_series)" target="_blank" rel="noopener">Wikipedia →</a>
+          <a href="https://www.imdb.com/title/tt5753856/" target="_blank" rel="noopener">IMDb →</a>
+          <a href="https://en.wikipedia.org/wiki/Dark_(TV_series)" target="_blank" rel="noopener">Wikipedia →</a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- 30. SONG OF THE DAY (PITCHFORK 9.0 + CLICKABLE TO YOUTUBE MUSIC) -->
+  <!-- 30. SONG OF THE DAY -->
   <div class="section-divider" id="song">
     <a class="section-chip-btn" href="#brief">↑ 30 · Song of the Day</a>
-    <span class="section-meta">★ 9.0/10 Pitchfork · Folk-Soul</span>
+    <span class="section-meta">★ 7.8/10 Pitchfork · Indie-Folk</span>
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card">
     <div style="display:flex;gap:16px;align-items:flex-start;">
-      <a class="media-cover-box" href="https://music.youtube.com/search?q=Labi+Siffre+Cannock+Chase" target="_blank" rel="noopener" title="Play Cannock Chase on YouTube Music">
-        <span style="font-size:28px;">🎵</span>
-        <span style="font-size:10px;font-weight:800;margin-top:4px;letter-spacing:0.06em;">PLAY ON</span>
-        <span style="font-size:10.5px;font-weight:700;opacity:0.9;">YT MUSIC</span>
+      <a href="https://music.youtube.com/search?q=Kings+of+Convenience+Rocky+Trail" target="_blank" rel="noopener" title="Play Rocky Trail on YouTube Music" style="flex-shrink:0;">
+        <img class="media-album" src="https://en.wikipedia.org/wiki/Special:FilePath/Peace_or_Love_by_Kings_of_Convenience.png" alt="Peace or Love album cover">
       </a>
       <div>
-        <span class="badge" style="background:rgba(168,85,247,0.16);color:#9333EA;">Niche Pick · ★ 9.0/10 Pitchfork</span>
-        <h3 class="story-headline" style="font-size:18px;">“Cannock Chase”</h3>
-        <p class="story-summary" style="font-size:14px;"><strong>Labi Siffre</strong> · <em>Crying, Laughing, Loving, Lying</em> (1972) · Folk-Soul. Recorded at Chappell Studios in London, this warm acoustic ballad remains a standout track on one of the most celebrated British singer-songwriter records of the 1970s.</p>
+        <span class="badge" style="background:rgba(168,85,247,0.16);color:#9333EA;">Niche Pick · ★ 7.8/10 Pitchfork</span>
+        <h3 class="story-headline" style="font-size:18px;">“Rocky Trail”</h3>
+        <p class="story-summary" style="font-size:14px;"><strong>Kings of Convenience</strong> · <em>Peace or Love</em> (2021) · Acoustic Indie-Folk. Crisp dual acoustic guitars and warm Nordic harmonies anchor the duo’s comeback single recorded in Bergen.</p>
         <div style="display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;font-weight:700;">
-          <a href="https://music.youtube.com/search?q=Labi+Siffre+Cannock+Chase" target="_blank" rel="noopener">Play on YouTube Music →</a>
-          <a href="https://en.wikipedia.org/wiki/Crying_Laughing_Loving_Lying" target="_blank" rel="noopener">Album Art Page →</a>
+          <a href="https://music.youtube.com/search?q=Kings+of+Convenience+Rocky+Trail" target="_blank" rel="noopener">Play on YouTube Music →</a>
+          <a href="https://en.wikipedia.org/wiki/Peace_or_Love" target="_blank" rel="noopener">Album Info →</a>
         </div>
       </div>
     </div>
@@ -1071,8 +1060,8 @@
   <div class="glass-card" style="padding:28px 30px;display:flex;gap:20px;align-items:center;">
     <div style="font-size:48px;line-height:1;color:var(--accent);font-weight:800;flex-shrink:0;">“</div>
     <div>
-      <blockquote style="margin:0 0 10px;font-size:19px;line-height:1.45;font-style:italic;font-weight:600;color:var(--text);">He who knows only his own side of the case knows little of that. His reasons may be good, and no one may have been able to refute them. But if he is equally unable to refute the reasons on the opposite side, he has no ground for preferring either opinion.</blockquote>
-      <div style="font-size:13.5px;color:var(--muted);"><strong>John Stuart Mill</strong> · <em>On Liberty</em> (1859) · <a href="https://en.wikiquote.org/wiki/John_Stuart_Mill" target="_blank" rel="noopener">Source →</a></div>
+      <blockquote style="margin:0 0 10px;font-size:19px;line-height:1.45;font-style:italic;font-weight:600;color:var(--text);">We do not rise to the level of our goals. We fall to the level of our systems. Your goal is your desired outcome. Your system is the collection of daily habits that will get you there.</blockquote>
+      <div style="font-size:13.5px;color:var(--muted);"><strong>James Clear</strong> · <em>Atomic Habits</em> (2018) · <a href="https://jamesclear.com/atomic-habits" target="_blank" rel="noopener">Source →</a></div>
     </div>
   </div>
 
@@ -1082,8 +1071,8 @@
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card" style="border-left:5px solid #B45309;padding:24px 26px;">
-    <h3 style="margin:0 0 8px;font-size:18px;font-weight:800;">⚡ Zero-Friction Downloads Archive</h3>
-    <p style="font-size:15.5px;line-height:1.6;margin:0;color:var(--text);">Move stray files in your <code>Downloads</code> folder into a dated <code>Archive/YYYY-MM</code> folder every night. You keep every PDF, CSV, and receipt searchable via Raycast in milliseconds without staring at a cluttered folder or worrying about deleting something important.</p>
+    <h3 style="margin:0 0 8px;font-size:18px;font-weight:800;">⚡ The 2-Minute Inbox Reset Rule</h3>
+    <p style="font-size:15.5px;line-height:1.6;margin:0;color:var(--text);">When scanning morning email or tasks, handle anything taking under two minutes on the spot—reply, archive, or add a single reminder. Leave only deep-work items visible so your working memory stays light for the hard problems.</p>
   </div>
 
   <!-- 33. FUN FACT OF THE DAY -->
@@ -1092,8 +1081,8 @@
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card" style="border-left:5px solid var(--good);padding:24px 26px;">
-    <h3 style="margin:0 0 8px;font-size:18px;font-weight:800;">🌍 Gothenburg’s Secret Climate Twin</h3>
-    <p style="font-size:15.5px;line-height:1.6;margin:0;color:var(--text);">Gothenburg sits at roughly the same northern latitude as Juneau, Alaska (<strong>57.7°N</strong>)—yet its average winter temperatures stay around <strong>10°C milder</strong> thanks to warm ocean waters carried northeast by the Gulf Stream and North Atlantic Current.</p>
+    <h3 style="margin:0 0 8px;font-size:18px;font-weight:800;">☕ Alingsås &amp; Sweden’s Coffee Capital</h3>
+    <p style="font-size:15.5px;line-height:1.6;margin:0;color:var(--text);">Alingsås—just 30 minutes northeast of Gothenburg—has roughly 30 independent cafés for a town of ~27,000 people, earning its title as Sweden’s official <strong>Capital of Fika</strong>.</p>
   </div>
 
   <!-- 34. PICTURE OF THE DAY -->
@@ -1103,16 +1092,16 @@
     <span class="nav-pills-group"><a class="nav-pill" href="#brief">↑ Index</a><a class="nav-pill" href="#top">↑ Top</a></span>
   </div>
   <div class="glass-card" style="padding:16px;">
-    <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1200&h=600&fit=crop" alt="Alpine mountain peaks illuminated by winter morning light" style="width:100%;height:340px;object-fit:cover;border-radius:18px;display:block;margin-bottom:10px;">
+    <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=1200&h=600&fit=crop" alt="Misty winter valleys at sunrise" style="width:100%;height:340px;object-fit:cover;border-radius:18px;display:block;margin-bottom:10px;">
     <div style="padding:0 4px;">
-      <p style="font-size:13.5px;margin:0 0 4px;"><strong>High-Altitude Winter Light:</strong> Sharp December sunrise across rugged alpine ridges in clear polar air.</p>
-      <div style="font-size:11.5px;color:var(--muted);">Repository: Unsplash · <a href="https://unsplash.com/photos/green-and-white-mountain-under-blue-sky-during-daytime-4a64822759023" target="_blank" rel="noopener">Explore Collection →</a></div>
+      <p style="font-size:13.5px;margin:0 0 4px;"><strong>First Light Over Winter Valleys:</strong> Low fog blankets layered ridges as the late-December sun breaks over the horizon.</p>
+      <div style="font-size:11.5px;color:var(--muted);">Repository: Unsplash · <a href="https://unsplash.com/" target="_blank" rel="noopener">Explore Collection →</a></div>
     </div>
   </div>
 
   <!-- 35. FOOTER -->
   <div style="text-align:center;font-size:12px;color:var(--muted);padding:10px 0 28px;">
-    <strong>The Daily Bugle</strong> · Gothenburg Edition · Fullscreen Liquid Glass UI · Sunday, December 27, 2026<br>
+    <strong>The Daily Bugle</strong> · Gothenburg Edition · Fullscreen Liquid Glass UI · Monday, December 28, 2026<br>
     All sections standalone · Agenda &amp; Healthy Goal in Executive Brief · Day Trip (Västtrafik ABC) · Index-style navigation · Interactive Light/Dark mode.<br>
     <div style="margin-top:8px;"><a class="nav-pill" href="#brief">↑ Back to Index</a> &nbsp; <a class="nav-pill" href="#top">↑ Back to Top</a></div>
   </div>
